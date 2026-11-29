@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-11-29T00:17:36Z",
+  "captured_at_utc": "2026-11-29T12:25:00Z",
   "espn_matchup_period": 12,
   "team_count": 12,
   "player_count": 176,
@@ -2872,11 +2872,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4432773,
-          "name": "Brian Thomas Jr.",
+          "player_id": 4869645,
+          "name": "Caleb Douglas",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 30,
+          "pro_team_id": 15,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2887,7 +2887,8 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         },
