@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-11-29T12:25:00Z",
+  "captured_at_utc": "2026-11-29T18:18:54Z",
   "espn_matchup_period": 12,
   "team_count": 12,
   "player_count": 176,
@@ -1558,11 +1558,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16027,
-          "name": "Buccaneers D/ST",
+          "player_id": -16026,
+          "name": "Seahawks D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 27,
+          "pro_team_id": 26,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -1609,11 +1609,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16026,
-          "name": "Seahawks D/ST",
+          "player_id": -16027,
+          "name": "Buccaneers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 26,
+          "pro_team_id": 27,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2607,11 +2607,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4239993,
-          "name": "Tee Higgins",
+          "player_id": 4880281,
+          "name": "Jordyn Tyson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 4,
+          "pro_team_id": 18,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2622,9 +2622,10 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4572680,
@@ -2698,22 +2699,6 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": -16025,
-          "name": "49ers D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 25,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            16,
-            20,
-            21
-          ],
-          "injury_status": "NORMAL"
-        },
-        {
           "player_id": 4882093,
           "name": "Bhayshul Tuten",
           "position": "RB",
@@ -2758,6 +2743,26 @@
           "position": "WR",
           "position_id": 3,
           "pro_team_id": 30,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "OUT"
+        },
+        {
+          "player_id": 4239993,
+          "name": "Tee Higgins",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 4,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
