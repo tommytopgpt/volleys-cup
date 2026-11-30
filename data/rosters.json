@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-11-29T18:18:54Z",
+  "captured_at_utc": "2026-11-30T13:01:34Z",
   "espn_matchup_period": 12,
   "team_count": 12,
   "player_count": 176,
@@ -244,7 +244,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4569603,
@@ -264,7 +264,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4360761,
@@ -477,7 +477,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4429096,
@@ -680,8 +680,8 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4432665,
-          "name": "Brock Bowers",
+          "player_id": 4429086,
+          "name": "Michael Mayer",
           "position": "TE",
           "position_id": 4,
           "pro_team_id": 13,
@@ -696,7 +696,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16004,
@@ -807,25 +807,23 @@
           "injury_status": "OUT"
         },
         {
-          "player_id": 4832800,
-          "name": "Denzel Boston",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 5,
+          "player_id": 4432665,
+          "name": "Brock Bowers",
+          "position": "TE",
+          "position_id": 4,
+          "pro_team_id": 13,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
           "eligible_slot_ids": [
-            3,
-            4,
             5,
+            6,
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4366031,
@@ -1171,7 +1169,7 @@
             20,
             21
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "DOUBTFUL"
         },
         {
           "player_id": 4430737,
@@ -1458,7 +1456,7 @@
             20,
             21
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4596448,
@@ -2217,7 +2215,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4428718,
@@ -2696,7 +2694,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4882093,
@@ -3277,7 +3275,7 @@
             23,
             25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 5081397,
