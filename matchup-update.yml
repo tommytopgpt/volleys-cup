@@ -1,0 +1,71 @@
+name: Sync Volleys Cup weekly matchups from ESPN
+
+on:
+  schedule:
+    # Sun/Mon: morning, afternoon and evening snapshots (UTC).
+    - cron: '15 13,16,19,22 * 9,10,11,12 0,1'
+    # Tuesday UTC = Monday night in America/New_York; capture MNF scoring.
+    - cron: '15 1,4 * 9,10,11,12 2'
+    # Tuesday morning: capture late/final corrections, independent of standings.
+    - cron: '15 14 * 9,10,11,12 2'
+  workflow_dispatch:
+    inputs:
+      probe_only:
+        description: 'Test ESPN weekly matchups without publishing'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: volleys-cup-matchup-sync
+  cancel-in-progress: false
+
+jobs:
+  matchups:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read and validate ESPN head-to-head scores
+        env:
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+        run: |
+          if [ "${{ github.event_name }}" = 'workflow_dispatch' ] && [ "${{ inputs.probe_only }}" = 'true' ]; then
+            python scripts/update_matchups.py --probe
+          else
+            python scripts/update_matchups.py
+          fi
+      - name: Commit verified matchup snapshot if changed
+        if: ${{ github.event_name == 'schedule' || inputs.probe_only == false }}
+        run: |
+          if [ ! -f data/matchups.json ]; then
+            echo '::error::Matchup file was not produced.'
+            exit 1
+          fi
+          git add -- data/matchups.json
+          if git diff --cached --quiet; then
+            echo 'No matchup changes to publish.'
+            exit 0
+          fi
+          git config user.name 'volleys-cup-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync ESPN weekly matchups'
+          # Other data workflows can commit concurrently; rebase before pushing.
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              echo 'Published matchup data.'
+              exit 0
+            fi
+            sleep 3
+          done
+          echo '::error::Unable to push matchup snapshot after 3 attempts.'
+          exit 1
