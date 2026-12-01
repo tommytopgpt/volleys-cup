@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-01T07:47:34Z",
-  "espn_matchup_period": 12,
+  "captured_at_utc": "2026-12-01T13:33:54Z",
+  "espn_matchup_period": 13,
   "team_count": 12,
-  "player_count": 176,
+  "player_count": 175,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -765,7 +765,7 @@
             20,
             21
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4696044,
@@ -889,26 +889,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4832955,
-          "name": "Emmett Johnson",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 12,
-          "lineup_slot_id": 2,
-          "lineup_slot": "RB",
-          "role": "starter",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23,
-            25
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
           "player_id": 4702555,
           "name": "Jonah Coleman",
           "position": "RB",
@@ -927,6 +907,25 @@
             25
           ],
           "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 3929630,
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 21,
+          "lineup_slot_id": 2,
+          "lineup_slot": "RB",
+          "role": "starter",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4374302,
@@ -949,11 +948,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4262921,
-          "name": "Justin Jefferson",
+          "player_id": 4362628,
+          "name": "Ja'Marr Chase",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 16,
+          "pro_team_id": 4,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -988,11 +987,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16014,
-          "name": "Rams D/ST",
+          "player_id": -16002,
+          "name": "Bills D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 14,
+          "pro_team_id": 2,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -1020,11 +1019,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4362628,
-          "name": "Ja'Marr Chase",
+          "player_id": 4262921,
+          "name": "Justin Jefferson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 4,
+          "pro_team_id": 16,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -1038,22 +1037,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": -16002,
-          "name": "Bills D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 2,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            16,
-            20,
-            21
-          ],
-          "injury_status": "NORMAL"
         },
         {
           "player_id": -16009,
@@ -1070,6 +1053,42 @@
             21
           ],
           "injury_status": "NORMAL"
+        },
+        {
+          "player_id": -16014,
+          "name": "Rams D/ST",
+          "position": "D/ST",
+          "position_id": 16,
+          "pro_team_id": 14,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            16,
+            20,
+            21
+          ],
+          "injury_status": "NORMAL"
+        },
+        {
+          "player_id": 4832955,
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 12,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23,
+            25
+          ],
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4575131,
@@ -1089,25 +1108,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 3929630,
-          "name": "Saquon Barkley",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 21,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4912274,
@@ -1172,6 +1172,25 @@
           "injury_status": "OUT"
         },
         {
+          "player_id": 4047365,
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 9,
+          "lineup_slot_id": 2,
+          "lineup_slot": "RB",
+          "role": "starter",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "QUESTIONABLE"
+        },
+        {
           "player_id": 4430737,
           "name": "Kyren Williams",
           "position": "RB",
@@ -1191,30 +1210,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4685382,
-          "name": "Omarion Hampton",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 24,
-          "lineup_slot_id": 2,
-          "lineup_slot": "RB",
-          "role": "starter",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4569618,
-          "name": "Garrett Wilson",
+          "player_id": 4612826,
+          "name": "Ladd McConkey",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 20,
+          "pro_team_id": 24,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1301,34 +1301,14 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429615,
-          "name": "Zay Flowers",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 33,
+          "player_id": 4685382,
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 24,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4047365,
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 9,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
           "eligible_slot_ids": [
             2,
             3,
@@ -1337,7 +1317,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4038441,
@@ -1398,11 +1378,31 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4612826,
-          "name": "Ladd McConkey",
+          "player_id": 4569618,
+          "name": "Garrett Wilson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 24,
+          "pro_team_id": 20,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4429615,
+          "name": "Zay Flowers",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 33,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1727,11 +1727,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4242335,
-          "name": "Jonathan Taylor",
+          "player_id": 4241416,
+          "name": "Chuba Hubbard",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 11,
+          "pro_team_id": 29,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1765,11 +1765,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241389,
-          "name": "CeeDee Lamb",
+          "player_id": 4427095,
+          "name": "DeMario Douglas",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 6,
+          "pro_team_id": 17,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1785,11 +1785,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4603186,
-          "name": "Jack Bech",
+          "player_id": 4685261,
+          "name": "Germie Bernard",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 13,
+          "pro_team_id": 23,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1800,7 +1800,8 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         },
@@ -1856,17 +1857,18 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241416,
-          "name": "Chuba Hubbard",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 29,
+          "player_id": 4241389,
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 6,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
           "eligible_slot_ids": [
-            2,
             3,
+            4,
+            5,
             7,
             20,
             21,
@@ -1908,43 +1910,21 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4427095,
-          "name": "DeMario Douglas",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 17,
+          "player_id": 4242335,
+          "name": "Jonathan Taylor",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 11,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
           "eligible_slot_ids": [
+            2,
             3,
-            4,
-            5,
             7,
             20,
             21,
             23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4685261,
-          "name": "Germie Bernard",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 23,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23,
-            25
           ],
           "injury_status": "ACTIVE"
         },
@@ -2500,7 +2480,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4426515,
@@ -2547,11 +2527,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4427366,
-          "name": "Breece Hall",
+          "player_id": 4882093,
+          "name": "Bhayshul Tuten",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 20,
+          "pro_team_id": 30,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -2563,7 +2543,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4429795,
@@ -2605,11 +2585,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4880281,
-          "name": "Jordyn Tyson",
+          "player_id": 4239993,
+          "name": "Tee Higgins",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 18,
+          "pro_team_id": 4,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2620,10 +2600,9 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4572680,
@@ -2697,11 +2676,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4882093,
-          "name": "Bhayshul Tuten",
+          "player_id": 4427366,
+          "name": "Breece Hall",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 30,
+          "pro_team_id": 20,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2713,7 +2692,28 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4880281,
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 18,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23,
+            25
+          ],
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4688813,
@@ -2753,27 +2753,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
-        },
-        {
-          "player_id": 4239993,
-          "name": "Tee Higgins",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 4,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 3116406,
