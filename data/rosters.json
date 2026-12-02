@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-02T01:12:25Z",
+  "captured_at_utc": "2026-12-02T07:46:28Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 173,
@@ -1155,23 +1155,6 @@
       "espn_team_id": 1,
       "players": [
         {
-          "player_id": 3122840,
-          "name": "Deshaun Watson",
-          "position": "QB",
-          "position_id": 1,
-          "pro_team_id": 5,
-          "lineup_slot_id": 0,
-          "lineup_slot": "QB",
-          "role": "starter",
-          "eligible_slot_ids": [
-            0,
-            7,
-            20,
-            21
-          ],
-          "injury_status": "INJURY_RESERVE"
-        },
-        {
           "player_id": 4047365,
           "name": "Josh Jacobs",
           "position": "RB",
@@ -1318,6 +1301,23 @@
             23
           ],
           "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 3122840,
+          "name": "Deshaun Watson",
+          "position": "QB",
+          "position_id": 1,
+          "pro_team_id": 5,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            0,
+            7,
+            20,
+            21
+          ],
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4038441,
