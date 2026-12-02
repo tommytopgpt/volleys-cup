@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-01T19:21:42Z",
+  "captured_at_utc": "2026-12-02T01:12:25Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 173,
@@ -264,7 +264,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4360761,
@@ -1169,7 +1169,7 @@
             20,
             21
           ],
-          "injury_status": "OUT"
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4047365,
@@ -2407,7 +2407,7 @@
             20,
             21
           ],
-          "injury_status": "DOUBTFUL"
+          "injury_status": "OUT"
         },
         {
           "player_id": 3054850,
@@ -2861,11 +2861,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4723086,
-          "name": "Colston Loveland",
+          "player_id": 4360248,
+          "name": "Kyle Pitts Sr.",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 3,
+          "pro_team_id": 1,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2877,7 +2877,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16030,
@@ -2912,14 +2912,33 @@
           "injury_status": "ACTIVE"
         },
         {
+          "player_id": 3916148,
+          "name": "Tony Pollard",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 10,
+          "lineup_slot_id": 23,
+          "lineup_slot": "FLEX",
+          "role": "starter",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
           "player_id": 4362619,
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 30,
-          "lineup_slot_id": 23,
-          "lineup_slot": "FLEX",
-          "role": "starter",
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
           "eligible_slot_ids": [
             2,
             3,
@@ -2950,30 +2969,11 @@
           "injury_status": "INJURY_RESERVE"
         },
         {
-          "player_id": 3916148,
-          "name": "Tony Pollard",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 10,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4360248,
-          "name": "Kyle Pitts Sr.",
+          "player_id": 4723086,
+          "name": "Colston Loveland",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 1,
+          "pro_team_id": 3,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2985,7 +2985,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 16800,
