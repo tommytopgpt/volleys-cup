@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-03T01:30:56Z",
+  "captured_at_utc": "2026-12-03T07:49:45Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 175,
@@ -2851,11 +2851,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4372016,
-          "name": "Jaylen Waddle",
+          "player_id": 4429205,
+          "name": "Jordan Addison",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 7,
+          "pro_team_id": 16,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2868,7 +2868,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4685278,
@@ -3018,11 +3018,11 @@
           "injury_status": "OUT"
         },
         {
-          "player_id": 16800,
-          "name": "Davante Adams",
+          "player_id": 4372016,
+          "name": "Jaylen Waddle",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 14,
+          "pro_team_id": 7,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -3035,7 +3035,7 @@
             21,
             23
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4710855,
@@ -3058,11 +3058,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4710714,
-          "name": "De'Zhaun Stribling",
+          "player_id": 16800,
+          "name": "Davante Adams",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 14,
           "lineup_slot_id": 21,
           "lineup_slot": "IR",
           "role": "ir",
@@ -3073,8 +3073,7 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
           "injury_status": "INJURY_RESERVE"
         }
