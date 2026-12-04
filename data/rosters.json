@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-04T06:33:56Z",
+  "captured_at_utc": "2026-12-04T12:39:30Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 174,
@@ -461,11 +461,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4696981,
-          "name": "Cam Skattebo",
+          "player_id": 4360569,
+          "name": "Jordan Mason",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 19,
+          "pro_team_id": 16,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -477,7 +477,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4429096,
@@ -499,11 +499,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4360569,
-          "name": "Jordan Mason",
+          "player_id": 4696981,
+          "name": "Cam Skattebo",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 16,
+          "pro_team_id": 19,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -515,7 +515,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4371733,
@@ -659,11 +659,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4241478,
-          "name": "DeVonta Smith",
+          "player_id": 2976212,
+          "name": "Stefon Diggs",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 21,
+          "pro_team_id": 28,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -676,7 +676,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4367209,
@@ -730,11 +730,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 2976212,
-          "name": "Stefon Diggs",
+          "player_id": 4241478,
+          "name": "DeVonta Smith",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 28,
+          "pro_team_id": 21,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -747,7 +747,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4571557,
