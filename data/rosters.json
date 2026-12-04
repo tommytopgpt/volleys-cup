@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-03T13:38:41Z",
+  "captured_at_utc": "2026-12-04T01:39:26Z",
   "espn_matchup_period": 13,
   "team_count": 12,
-  "player_count": 175,
+  "player_count": 174,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -77,7 +77,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4567750,
@@ -187,7 +187,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4678008,
@@ -1037,22 +1037,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16009,
-          "name": "Packers D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 9,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            16,
-            20,
-            21
-          ],
-          "injury_status": "NORMAL"
-        },
-        {
           "player_id": -16014,
           "name": "Rams D/ST",
           "position": "D/ST",
@@ -1108,11 +1092,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4912274,
-          "name": "Sione Vaki",
+          "player_id": 4429501,
+          "name": "Ray Davis",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 8,
+          "pro_team_id": 2,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1127,14 +1111,14 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429059,
-          "name": "Woody Marks",
+          "player_id": 4912274,
+          "name": "Sione Vaki",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 34,
-          "lineup_slot_id": 21,
-          "lineup_slot": "IR",
-          "role": "ir",
+          "pro_team_id": 8,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
           "eligible_slot_ids": [
             2,
             3,
@@ -1454,7 +1438,7 @@
             20,
             21
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4596448,
@@ -1493,7 +1477,7 @@
             23,
             25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 3915416,
@@ -1909,6 +1893,25 @@
           "injury_status": "ACTIVE"
         },
         {
+          "player_id": 4040761,
+          "name": "Devin Singletary",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 19,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
           "player_id": 4242335,
           "name": "Jonathan Taylor",
           "position": "RB",
@@ -1926,26 +1929,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4432708,
-          "name": "Marvin Harrison Jr.",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 34,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4723820,
@@ -2410,7 +2393,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16003,
