@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-04T01:39:26Z",
+  "captured_at_utc": "2026-12-04T06:33:56Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 174,
@@ -2162,26 +2162,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4870808,
-          "name": "Jeremiyah Love",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 22,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23,
-            25
-          ],
-          "injury_status": "INJURY_RESERVE"
-        },
-        {
           "player_id": 4428331,
           "name": "Rashee Rice",
           "position": "WR",
@@ -2220,6 +2200,26 @@
             23
           ],
           "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4870808,
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 22,
+          "lineup_slot_id": 21,
+          "lineup_slot": "IR",
+          "role": "ir",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23,
+            25
+          ],
+          "injury_status": "INJURY_RESERVE"
         }
       ]
     },
@@ -2284,11 +2284,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4426354,
-          "name": "George Pickens",
+          "player_id": 4047650,
+          "name": "DK Metcalf",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 6,
+          "pro_team_id": 23,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2301,7 +2301,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4685472,
@@ -2343,11 +2343,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16019,
-          "name": "Giants D/ST",
+          "player_id": -16003,
+          "name": "Bears D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 19,
+          "pro_team_id": 3,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -2376,11 +2376,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4047650,
-          "name": "DK Metcalf",
+          "player_id": 4426354,
+          "name": "George Pickens",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 23,
+          "pro_team_id": 6,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2393,14 +2393,14 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16003,
-          "name": "Bears D/ST",
+          "player_id": -16019,
+          "name": "Giants D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 3,
+          "pro_team_id": 19,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
