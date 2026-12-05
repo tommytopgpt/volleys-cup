@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-04T18:28:05Z",
+  "captured_at_utc": "2026-12-05T00:31:54Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 174,
@@ -77,7 +77,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4567750,
@@ -244,7 +244,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4569603,
@@ -515,7 +515,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4371733,
@@ -695,7 +695,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16004,
@@ -841,7 +841,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4429676,
@@ -923,7 +923,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4374302,
@@ -1438,7 +1438,7 @@
             20,
             21
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4596448,
@@ -1622,7 +1622,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4431459,
@@ -1662,7 +1662,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 5083754,
@@ -2051,7 +2051,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4361307,
@@ -2123,7 +2123,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4432577,
@@ -2301,7 +2301,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4685472,
@@ -2464,7 +2464,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4426515,
@@ -2511,8 +2511,8 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4882093,
-          "name": "Bhayshul Tuten",
+          "player_id": 2576336,
+          "name": "Ameer Abdullah",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 30,
@@ -2527,7 +2527,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4429795,
@@ -2660,21 +2660,23 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4429084,
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "position_id": 1,
-          "pro_team_id": 11,
+          "player_id": 4882093,
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
           "eligible_slot_ids": [
-            0,
+            2,
+            3,
             7,
             20,
-            21
+            21,
+            23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4427366,
@@ -2733,7 +2735,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 3116406,
