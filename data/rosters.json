@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-05T00:31:54Z",
+  "captured_at_utc": "2026-12-05T12:29:17Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 174,
@@ -2073,11 +2073,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16028,
-          "name": "Commanders D/ST",
+          "player_id": -16009,
+          "name": "Packers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 28,
+          "pro_team_id": 9,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
