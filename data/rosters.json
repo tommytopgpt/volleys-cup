@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-05T12:29:17Z",
+  "captured_at_utc": "2026-12-05T18:19:13Z",
   "espn_matchup_period": 13,
   "team_count": 12,
-  "player_count": 174,
+  "player_count": 175,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -1248,7 +1248,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16034,
@@ -2106,11 +2106,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3126486,
-          "name": "Deebo Samuel Sr.",
+          "player_id": 4373678,
+          "name": "Khalil Shakir",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 2,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2123,7 +2123,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4432577,
@@ -2160,6 +2160,26 @@
             23
           ],
           "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 3126486,
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 25,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "OUT"
         },
         {
           "player_id": 4428331,
