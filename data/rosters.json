@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-06T00:18:36Z",
+  "captured_at_utc": "2026-12-06T12:25:19Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 175,
@@ -139,11 +139,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16020,
-          "name": "Jets D/ST",
+          "player_id": -16023,
+          "name": "Steelers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 20,
+          "pro_team_id": 23,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -267,11 +267,11 @@
           "injury_status": "INJURY_RESERVE"
         },
         {
-          "player_id": 4360761,
-          "name": "Michael Wilson",
+          "player_id": 4361432,
+          "name": "Romeo Doubs",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 22,
+          "pro_team_id": 17,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -284,14 +284,14 @@
             21,
             23
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4361432,
-          "name": "Romeo Doubs",
+          "player_id": 4360761,
+          "name": "Michael Wilson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 17,
+          "pro_team_id": 22,
           "lineup_slot_id": 21,
           "lineup_slot": "IR",
           "role": "ir",
@@ -304,7 +304,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "INJURY_RESERVE"
         }
       ]
     },
@@ -3205,11 +3205,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16008,
-          "name": "Lions D/ST",
+          "player_id": -16028,
+          "name": "Commanders D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 8,
+          "pro_team_id": 28,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
