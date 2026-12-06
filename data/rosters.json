@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-05T18:19:13Z",
+  "captured_at_utc": "2026-12-06T00:18:36Z",
   "espn_matchup_period": 13,
   "team_count": 12,
   "player_count": 175,
@@ -304,7 +304,7 @@
             21,
             23
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "QUESTIONABLE"
         }
       ]
     },
@@ -598,7 +598,7 @@
             20,
             21
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4567048,
@@ -1053,6 +1053,25 @@
           "injury_status": "NORMAL"
         },
         {
+          "player_id": 4887558,
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 26,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
           "player_id": 4832955,
           "name": "Emmett Johnson",
           "position": "RB",
@@ -1078,25 +1097,6 @@
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 28,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4429501,
-          "name": "Ray Davis",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 2,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1477,7 +1477,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 3915416,
@@ -1728,11 +1728,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4426385,
-          "name": "Zach Charbonnet",
+          "player_id": 4040761,
+          "name": "Devin Singletary",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 26,
+          "pro_team_id": 19,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1747,11 +1747,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4870795,
-          "name": "Makai Lemon",
+          "player_id": 4241389,
+          "name": "CeeDee Lamb",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 21,
+          "pro_team_id": 6,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1762,8 +1762,7 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
           "injury_status": "ACTIVE"
         },
@@ -1840,18 +1839,17 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241389,
-          "name": "CeeDee Lamb",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 6,
+          "player_id": 4426385,
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 26,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
           "eligible_slot_ids": [
+            2,
             3,
-            4,
-            5,
             7,
             20,
             21,
@@ -1893,25 +1891,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4040761,
-          "name": "Devin Singletary",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 19,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
           "player_id": 4242335,
           "name": "Jonathan Taylor",
           "position": "RB",
@@ -1927,6 +1906,27 @@
             20,
             21,
             23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4870795,
+          "name": "Makai Lemon",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 21,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         },
@@ -3002,7 +3002,7 @@
             21,
             23
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4723086,
