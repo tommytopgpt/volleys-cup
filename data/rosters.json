@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-06T12:25:19Z",
+  "captured_at_utc": "2026-12-06T18:18:50Z",
   "espn_matchup_period": 13,
   "team_count": 12,
-  "player_count": 175,
+  "player_count": 174,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -117,7 +117,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4036133,
@@ -387,7 +387,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4431299,
@@ -656,7 +656,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 2976212,
@@ -1154,11 +1154,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4047365,
-          "name": "Josh Jacobs",
+          "player_id": 4430737,
+          "name": "Kyren Williams",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 9,
+          "pro_team_id": 14,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1170,14 +1170,14 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4430737,
-          "name": "Kyren Williams",
+          "player_id": 4685382,
+          "name": "Omarion Hampton",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 14,
+          "pro_team_id": 24,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1283,11 +1283,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685382,
-          "name": "Omarion Hampton",
+          "player_id": 4047365,
+          "name": "Josh Jacobs",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 24,
+          "pro_team_id": 9,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -1438,7 +1438,7 @@
             20,
             21
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4596448,
@@ -1460,11 +1460,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685512,
-          "name": "Jadarian Price",
+          "player_id": 4035538,
+          "name": "David Montgomery",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 26,
+          "pro_team_id": 34,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1474,10 +1474,9 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 3915416,
@@ -1517,7 +1516,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4430027,
@@ -1604,25 +1603,6 @@
             21
           ],
           "injury_status": "NORMAL"
-        },
-        {
-          "player_id": 4035538,
-          "name": "David Montgomery",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 34,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4431459,
@@ -2263,7 +2243,7 @@
             20,
             21
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4362238,
@@ -2589,11 +2569,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4239993,
-          "name": "Tee Higgins",
+          "player_id": 16737,
+          "name": "Mike Evans",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 4,
+          "pro_team_id": 25,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2606,7 +2586,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4572680,
@@ -2660,11 +2640,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 16737,
-          "name": "Mike Evans",
+          "player_id": 2977187,
+          "name": "Cooper Kupp",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 26,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2677,7 +2657,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4882093,
@@ -2758,11 +2738,11 @@
           "injury_status": "OUT"
         },
         {
-          "player_id": 3116406,
-          "name": "Tyreek Hill",
+          "player_id": 4239993,
+          "name": "Tee Higgins",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 0,
+          "pro_team_id": 4,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2775,7 +2755,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4431452,
@@ -3163,7 +3143,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4430878,
