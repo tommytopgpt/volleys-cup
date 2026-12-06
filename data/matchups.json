@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 13,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-06T14:14:49Z",
+  "captured_at_utc": "2026-12-06T17:00:18Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -17,7 +17,7 @@
         "espn_team_id": 1,
         "points": 0.0,
         "live_points": 2.0,
-        "projected_final_points": 89.13,
+        "projected_final_points": 88.47,
         "players": [
           {
             "player_id": 3912547,
@@ -27,18 +27,18 @@
             "points": 0.0
           },
           {
-            "player_id": 4047365,
-            "name": "Josh Jacobs",
-            "slot": "RB",
-            "pro_team_id": 9,
-            "points": 0.0
-          },
-          {
             "player_id": 4430737,
             "name": "Kyren Williams",
             "slot": "RB",
             "pro_team_id": 14,
             "points": 2.0
+          },
+          {
+            "player_id": 4685382,
+            "name": "Omarion Hampton",
+            "slot": "RB",
+            "pro_team_id": 24,
+            "points": 0.0
           },
           {
             "player_id": 4612826,
@@ -76,10 +76,10 @@
             "points": 0.0
           },
           {
-            "player_id": 4685382,
-            "name": "Omarion Hampton",
+            "player_id": 4047365,
+            "name": "Josh Jacobs",
             "slot": "FLEX",
-            "pro_team_id": 24,
+            "pro_team_id": 9,
             "points": 0.0
           }
         ],
@@ -168,7 +168,7 @@
         "espn_team_id": 2,
         "points": 0.0,
         "live_points": 17.5,
-        "projected_final_points": 102.22,
+        "projected_final_points": 102.23,
         "players": [
           {
             "player_id": 4361741,
@@ -319,7 +319,7 @@
         "espn_team_id": 8,
         "points": 0.0,
         "live_points": 4.9,
-        "projected_final_points": 115.1,
+        "projected_final_points": 115.31,
         "players": [
           {
             "player_id": 3046779,
@@ -392,7 +392,7 @@
         "espn_team_id": 3,
         "points": 0.0,
         "live_points": 0.0,
-        "projected_final_points": 104.43,
+        "projected_final_points": 112.64,
         "players": [
           {
             "player_id": 3915511,
@@ -409,10 +409,10 @@
             "points": 0.0
           },
           {
-            "player_id": 4685512,
-            "name": "Jadarian Price",
+            "player_id": 4035538,
+            "name": "David Montgomery",
             "slot": "RB",
-            "pro_team_id": 26,
+            "pro_team_id": 34,
             "points": 0.0
           },
           {
@@ -543,7 +543,7 @@
         "espn_team_id": 7,
         "points": 0.0,
         "live_points": 0.0,
-        "projected_final_points": 114.33,
+        "projected_final_points": 114.35,
         "players": [
           {
             "player_id": 4036378,
@@ -621,7 +621,7 @@
         "espn_team_id": 12,
         "points": 0.0,
         "live_points": 0.0,
-        "projected_final_points": 92.82,
+        "projected_final_points": 93.75,
         "players": [
           {
             "player_id": 4431611,
@@ -694,7 +694,7 @@
         "espn_team_id": 6,
         "points": 0.0,
         "live_points": 0.0,
-        "projected_final_points": 98.98,
+        "projected_final_points": 99.08,
         "players": [
           {
             "player_id": 4426348,
@@ -772,7 +772,7 @@
         "espn_team_id": 9,
         "points": 0.0,
         "live_points": 0.0,
-        "projected_final_points": 114.29,
+        "projected_final_points": 114.28,
         "players": [
           {
             "player_id": 4360310,
@@ -845,7 +845,7 @@
         "espn_team_id": 11,
         "points": 0.0,
         "live_points": 9.0,
-        "projected_final_points": 107.62,
+        "projected_final_points": 96.88,
         "players": [
           {
             "player_id": 14880,
