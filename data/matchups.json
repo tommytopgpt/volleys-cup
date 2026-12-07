@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 13,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-07T14:34:04Z",
+  "captured_at_utc": "2026-12-07T20:38:39Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -318,8 +318,8 @@
       "home": {
         "espn_team_id": 8,
         "points": 0.0,
-        "live_points": 144.02,
-        "projected_final_points": 144.02,
+        "live_points": 145.02,
+        "projected_final_points": 145.02,
         "players": [
           {
             "player_id": 3046779,
@@ -368,7 +368,7 @@
             "name": "Bills D/ST",
             "slot": "D/ST",
             "pro_team_id": 2,
-            "points": 5.0
+            "points": 6.0
           },
           {
             "player_id": 4567104,
