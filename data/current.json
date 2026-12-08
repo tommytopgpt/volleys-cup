@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "as_of_week": 12,
+  "as_of_week": 13,
   "status": "provisional",
   "source": "ESPN Fantasy API (automated, finalized records)",
   "playoff_spots": 6,
@@ -10,109 +10,109 @@
       "gm_id": 8,
       "team": "Low Country Cougars",
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "pf": 1400.22,
-      "pa": 1274.0
+      "pf": 1522.88,
+      "pa": 1419.6
+    },
+    {
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "wins": 9,
+      "losses": 4,
+      "ties": 0,
+      "pf": 1428.7,
+      "pa": 1312.64
     },
     {
       "gm_id": 11,
       "team": "Westside Wolves",
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "pf": 1409.7,
-      "pa": 1254.72
-    },
-    {
-      "gm_id": 9,
-      "team": "Damn S3xy gOATs",
-      "wins": 8,
-      "losses": 4,
-      "ties": 0,
-      "pf": 1322.28,
-      "pa": 1239.16
+      "pf": 1486.48,
+      "pa": 1348.98
     },
     {
       "gm_id": 13,
       "team": "Bedford Bulls",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pf": 1318.5,
-      "pa": 1140.88
+      "pf": 1412.76,
+      "pa": 1217.66
     },
     {
       "gm_id": 3,
       "team": "The Sloths",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pf": 1202.24,
-      "pa": 1209.5
+      "pf": 1276.64,
+      "pa": 1262.06
+    },
+    {
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1319.18,
+      "pa": 1394.14
     },
     {
       "gm_id": 18,
       "team": "Williamsburg Squirrels",
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pf": 1316.02,
-      "pa": 1288.66
+      "pf": 1389.5,
+      "pa": 1395.08
     },
     {
-      "gm_id": 1,
-      "team": "Screaming Alpacas",
-      "wins": 6,
-      "losses": 6,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "wins": 5,
+      "losses": 8,
       "ties": 0,
-      "pf": 1192.26,
-      "pa": 1335.96
+      "pf": 1418.6,
+      "pa": 1312.44
     },
     {
       "gm_id": 19,
       "team": "Fort Greene Foxes",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pf": 1247.06,
-      "pa": 1331.26
+      "pf": 1305.24,
+      "pa": 1458.18
     },
     {
       "gm_id": 12,
       "team": "💩 Bees",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pf": 1219.72,
-      "pa": 1300.56
+      "pf": 1272.28,
+      "pa": 1374.96
     },
     {
       "gm_id": 5,
       "team": "Lord Commander Krumbs XVIII",
       "wins": 5,
-      "losses": 7,
-      "ties": 0,
-      "pf": 1174.46,
-      "pa": 1294.38
-    },
-    {
-      "gm_id": 2,
-      "team": "Duck's Ducks",
-      "wins": 4,
       "losses": 8,
       "ties": 0,
-      "pf": 1273.58,
-      "pa": 1233.4
+      "pf": 1253.5,
+      "pa": 1439.4
     },
     {
       "gm_id": 17,
       "team": "Brunswick Torenados",
-      "wins": 2,
+      "wins": 3,
       "losses": 10,
       "ties": 0,
-      "pf": 1170.92,
-      "pa": 1344.48
+      "pf": 1316.52,
+      "pa": 1467.14
     }
   ]
 }
