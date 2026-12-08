@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-08T00:24:44Z",
-  "espn_matchup_period": 13,
+  "captured_at_utc": "2026-12-08T12:37:40Z",
+  "espn_matchup_period": 14,
   "team_count": 12,
-  "player_count": 174,
+  "player_count": 171,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -244,7 +244,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4569603,
@@ -515,7 +515,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4371733,
@@ -639,11 +639,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4248528,
-          "name": "Christian Watson",
+          "player_id": 4241478,
+          "name": "DeVonta Smith",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 9,
+          "pro_team_id": 21,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -679,11 +679,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4367209,
-          "name": "Greg Dulcich",
+          "player_id": 4432665,
+          "name": "Brock Bowers",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 15,
+          "pro_team_id": 13,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -695,7 +695,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16004,
@@ -714,11 +714,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4363538,
-          "name": "Chad Ryland",
+          "player_id": 4686361,
+          "name": "Cam Little",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 22,
+          "pro_team_id": 30,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -730,11 +730,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241478,
-          "name": "DeVonta Smith",
+          "player_id": 4248528,
+          "name": "Christian Watson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 21,
+          "pro_team_id": 9,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -750,27 +750,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4571557,
-          "name": "Spencer Shrader",
-          "position": "K",
-          "position_id": 5,
-          "pro_team_id": 11,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            17,
-            20,
-            21
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4890973,
-          "name": "Ashton Jeanty",
+          "player_id": 4361579,
+          "name": "Javonte Williams",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 13,
+          "pro_team_id": 6,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -803,25 +787,6 @@
             25
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4432665,
-          "name": "Brock Bowers",
-          "position": "TE",
-          "position_id": 4,
-          "pro_team_id": 13,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            5,
-            6,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "OUT"
         },
         {
           "player_id": 4366031,
@@ -1192,11 +1157,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4612826,
-          "name": "Ladd McConkey",
+          "player_id": 4258173,
+          "name": "Nico Collins",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 24,
+          "pro_team_id": 34,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1212,11 +1177,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4258173,
-          "name": "Nico Collins",
+          "player_id": 4429615,
+          "name": "Zay Flowers",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 34,
+          "pro_team_id": 33,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1380,11 +1345,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429615,
-          "name": "Zay Flowers",
+          "player_id": 4612826,
+          "name": "Ladd McConkey",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 33,
+          "pro_team_id": 24,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1929,7 +1894,7 @@
             23,
             25
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         }
       ]
     },
@@ -2159,7 +2124,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4428331,
@@ -2511,8 +2476,8 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 2576336,
-          "name": "Ameer Abdullah",
+          "player_id": 4882093,
+          "name": "Bhayshul Tuten",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 30,
@@ -2527,7 +2492,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4429795,
@@ -2640,11 +2605,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 2977187,
-          "name": "Cooper Kupp",
+          "player_id": 4432620,
+          "name": "Parker Washington",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 26,
+          "pro_team_id": 30,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2657,11 +2622,11 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4882093,
-          "name": "Bhayshul Tuten",
+          "player_id": 2576336,
+          "name": "Ameer Abdullah",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 30,
@@ -2676,7 +2641,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4427366,
@@ -2718,26 +2683,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4432620,
-          "name": "Parker Washington",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 30,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "OUT"
-        },
-        {
           "player_id": 4239993,
           "name": "Tee Higgins",
           "position": "WR",
@@ -2755,7 +2700,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4431452,
@@ -2837,11 +2782,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429205,
-          "name": "Jordan Addison",
+          "player_id": 4372016,
+          "name": "Jaylen Waddle",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 16,
+          "pro_team_id": 7,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2854,7 +2799,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4685278,
@@ -2912,11 +2857,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4686361,
-          "name": "Cam Little",
+          "player_id": 4571557,
+          "name": "Spencer Shrader",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 30,
+          "pro_team_id": 11,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -2928,11 +2873,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4361579,
-          "name": "Javonte Williams",
+          "player_id": 4890973,
+          "name": "Ashton Jeanty",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 6,
+          "pro_team_id": 13,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -3004,11 +2949,11 @@
           "injury_status": "OUT"
         },
         {
-          "player_id": 4372016,
-          "name": "Jaylen Waddle",
+          "player_id": 4429205,
+          "name": "Jordan Addison",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 7,
+          "pro_team_id": 16,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -3021,7 +2966,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4710855,
