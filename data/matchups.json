@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 13,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-08T02:27:32Z",
+  "captured_at_utc": "2026-12-08T05:16:36Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -16,15 +16,15 @@
       "home": {
         "espn_team_id": 1,
         "points": 0.0,
-        "live_points": 55.94,
-        "projected_final_points": 71.73,
+        "live_points": 58.18,
+        "projected_final_points": 58.18,
         "players": [
           {
             "player_id": 3912547,
             "name": "Sam Darnold",
             "slot": "QB",
             "pro_team_id": 26,
-            "points": 4.04
+            "points": 6.28
           },
           {
             "player_id": 4430737,
@@ -89,15 +89,15 @@
       "away": {
         "espn_team_id": 5,
         "points": 0.0,
-        "live_points": 125.76,
-        "projected_final_points": 135.56,
+        "live_points": 126.92,
+        "projected_final_points": 126.92,
         "players": [
           {
             "player_id": 2577417,
             "name": "Dak Prescott",
             "slot": "QB",
             "pro_team_id": 6,
-            "points": 6.66
+            "points": 7.82
           },
           {
             "player_id": 3042519,
@@ -240,8 +240,8 @@
       "away": {
         "espn_team_id": 10,
         "points": 0.0,
-        "live_points": 70.18,
-        "projected_final_points": 77.97,
+        "live_points": 73.48,
+        "projected_final_points": 73.48,
         "players": [
           {
             "player_id": 3918298,
@@ -304,7 +304,7 @@
             "name": "Javonte Williams",
             "slot": "FLEX",
             "pro_team_id": 6,
-            "points": 2.8
+            "points": 6.1
           }
         ],
         "gm_id": 18,
@@ -542,8 +542,8 @@
       "away": {
         "espn_team_id": 7,
         "points": 0.0,
-        "live_points": 115.26,
-        "projected_final_points": 133.37,
+        "live_points": 122.66,
+        "projected_final_points": 122.66,
         "players": [
           {
             "player_id": 4036378,
@@ -571,7 +571,7 @@
             "name": "CeeDee Lamb",
             "slot": "WR",
             "pro_team_id": 6,
-            "points": 17.4
+            "points": 18.4
           },
           {
             "player_id": 4682648,
@@ -606,7 +606,7 @@
             "name": "Zach Charbonnet",
             "slot": "FLEX",
             "pro_team_id": 26,
-            "points": 19.1
+            "points": 25.5
           }
         ],
         "gm_id": 8,
@@ -620,8 +620,8 @@
       "home": {
         "espn_team_id": 12,
         "points": 0.0,
-        "live_points": 49.66,
-        "projected_final_points": 61.56,
+        "live_points": 52.56,
+        "projected_final_points": 52.56,
         "players": [
           {
             "player_id": 4431611,
@@ -656,7 +656,7 @@
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
             "pro_team_id": 26,
-            "points": 1.3
+            "points": 4.2
           },
           {
             "player_id": 3116164,
@@ -693,8 +693,8 @@
       "away": {
         "espn_team_id": 6,
         "points": 0.0,
-        "live_points": 71.7,
-        "projected_final_points": 78.64,
+        "live_points": 74.4,
+        "projected_final_points": 74.4,
         "players": [
           {
             "player_id": 4426348,
@@ -757,7 +757,7 @@
             "name": "George Pickens",
             "slot": "FLEX",
             "pro_team_id": 6,
-            "points": 1.1
+            "points": 3.8
           }
         ],
         "gm_id": 3,
@@ -845,7 +845,7 @@
         "espn_team_id": 11,
         "points": 0.0,
         "live_points": 76.78,
-        "projected_final_points": 80.68,
+        "projected_final_points": 76.78,
         "players": [
           {
             "player_id": 14880,
