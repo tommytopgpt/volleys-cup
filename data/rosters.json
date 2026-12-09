@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-09T00:30:57Z",
+  "captured_at_utc": "2026-12-09T07:13:18Z",
   "espn_matchup_period": 14,
   "team_count": 12,
-  "player_count": 169,
+  "player_count": 168,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -1637,11 +1637,11 @@
       "espn_team_id": 7,
       "players": [
         {
-          "player_id": 4036378,
-          "name": "Jordan Love",
+          "player_id": 4685720,
+          "name": "Bryce Young",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 9,
+          "pro_team_id": 29,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -1673,11 +1673,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4040761,
-          "name": "Devin Singletary",
+          "player_id": 4242335,
+          "name": "Jonathan Taylor",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 19,
+          "pro_team_id": 11,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1690,26 +1690,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4241389,
-          "name": "CeeDee Lamb",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 6,
-          "lineup_slot_id": 4,
-          "lineup_slot": "WR",
-          "role": "starter",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4682648,
@@ -1731,6 +1711,27 @@
             25
           ],
           "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4723820,
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 20,
+          "lineup_slot_id": 4,
+          "lineup_slot": "WR",
+          "role": "starter",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23,
+            25
+          ],
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4361050,
@@ -1768,11 +1769,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 3917232,
-          "name": "Tyler Bass",
+          "player_id": 2971573,
+          "name": "Ka'imi Fairbairn",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 2,
+          "pro_team_id": 34,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -1803,11 +1804,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 2971573,
-          "name": "Ka'imi Fairbairn",
+          "player_id": 3917232,
+          "name": "Tyler Bass",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 34,
+          "pro_team_id": 2,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1819,11 +1820,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685720,
-          "name": "Bryce Young",
+          "player_id": 4036378,
+          "name": "Jordan Love",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 29,
+          "pro_team_id": 9,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1836,11 +1837,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4242335,
-          "name": "Jonathan Taylor",
+          "player_id": 4040761,
+          "name": "Devin Singletary",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 11,
+          "pro_team_id": 19,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1855,11 +1856,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4870795,
-          "name": "Makai Lemon",
+          "player_id": 4241389,
+          "name": "CeeDee Lamb",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 21,
+          "pro_team_id": 6,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1870,29 +1871,7 @@
             7,
             20,
             21,
-            23,
-            25
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4723820,
-          "name": "Omar Cooper Jr.",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 20,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23,
-            25
+            23
           ],
           "injury_status": "QUESTIONABLE"
         }
@@ -2927,7 +2906,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4710855,
