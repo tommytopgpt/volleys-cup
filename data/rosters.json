@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-09T13:01:43Z",
+  "captured_at_utc": "2026-12-09T18:40:25Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -117,7 +117,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4036133,
@@ -1250,7 +1250,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16034,
@@ -1474,7 +1474,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 3915416,
@@ -2033,11 +2033,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4361307,
-          "name": "Trey McBride",
+          "player_id": 4576297,
+          "name": "AJ Barner",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 22,
+          "pro_team_id": 26,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2052,11 +2052,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16009,
-          "name": "Packers D/ST",
+          "player_id": -16029,
+          "name": "Panthers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 9,
+          "pro_team_id": 29,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -2141,11 +2141,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4576297,
-          "name": "AJ Barner",
+          "player_id": 4361307,
+          "name": "Trey McBride",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 26,
+          "pro_team_id": 22,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2392,7 +2392,7 @@
             23,
             25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16019,
@@ -3115,7 +3115,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4426388,
