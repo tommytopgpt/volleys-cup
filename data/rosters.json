@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-10T13:09:54Z",
+  "captured_at_utc": "2026-12-10T18:53:32Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -1458,11 +1458,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4035538,
-          "name": "David Montgomery",
+          "player_id": 4569173,
+          "name": "Rhamondre Stevenson",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 34,
+          "pro_team_id": 17,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1474,7 +1474,7 @@
             21,
             23
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 3915416,
@@ -1568,23 +1568,25 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4569173,
-          "name": "Rhamondre Stevenson",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 17,
+          "player_id": 4870653,
+          "name": "KC Concepcion",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 5,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
           "eligible_slot_ids": [
-            2,
             3,
+            4,
+            5,
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16026,
@@ -1601,6 +1603,25 @@
             21
           ],
           "injury_status": "NORMAL"
+        },
+        {
+          "player_id": 4035538,
+          "name": "David Montgomery",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 34,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4431459,
@@ -1620,27 +1641,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4870653,
-          "name": "KC Concepcion",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 5,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23,
-            25
-          ],
-          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 5083754,
