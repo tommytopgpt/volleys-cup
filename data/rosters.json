@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-10T07:17:54Z",
+  "captured_at_utc": "2026-12-10T13:09:54Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -3016,11 +3016,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429205,
-          "name": "Jordan Addison",
+          "player_id": 4428718,
+          "name": "Tre Tucker",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 16,
+          "pro_team_id": 13,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -3177,11 +3177,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16028,
-          "name": "Commanders D/ST",
+          "player_id": -16021,
+          "name": "Eagles D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 28,
+          "pro_team_id": 21,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
