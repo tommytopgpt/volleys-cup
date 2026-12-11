@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-11T07:12:20Z",
+  "captured_at_utc": "2026-12-11T12:58:15Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -2511,11 +2511,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4882093,
-          "name": "Bhayshul Tuten",
+          "player_id": 4427366,
+          "name": "Breece Hall",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 30,
+          "pro_team_id": 20,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -2527,7 +2527,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4429795,
@@ -2693,11 +2693,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4427366,
-          "name": "Breece Hall",
+          "player_id": 4882093,
+          "name": "Bhayshul Tuten",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 20,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2709,7 +2709,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4688813,
