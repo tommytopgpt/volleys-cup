@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-11T00:40:41Z",
+  "captured_at_utc": "2026-12-11T07:12:20Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -331,11 +331,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3117251,
-          "name": "Christian McCaffrey",
+          "player_id": 4429096,
+          "name": "Blake Corum",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 25,
+          "pro_team_id": 14,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -350,11 +350,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4569987,
-          "name": "Jaylen Warren",
+          "player_id": 3117251,
+          "name": "Christian McCaffrey",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 23,
+          "pro_team_id": 25,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -480,25 +480,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429096,
-          "name": "Blake Corum",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 14,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
           "player_id": 4696981,
           "name": "Cam Skattebo",
           "position": "RB",
@@ -516,6 +497,25 @@
             23
           ],
           "injury_status": "QUESTIONABLE"
+        },
+        {
+          "player_id": 4569987,
+          "name": "Jaylen Warren",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 23,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4371733,
@@ -928,11 +928,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4374302,
-          "name": "Amon-Ra St. Brown",
+          "player_id": 4362628,
+          "name": "Ja'Marr Chase",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 8,
+          "pro_team_id": 4,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -948,11 +948,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4362628,
-          "name": "Ja'Marr Chase",
+          "player_id": 4262921,
+          "name": "Justin Jefferson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 4,
+          "pro_team_id": 16,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1019,11 +1019,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4262921,
-          "name": "Justin Jefferson",
+          "player_id": 4374302,
+          "name": "Amon-Ra St. Brown",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 16,
+          "pro_team_id": 8,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
