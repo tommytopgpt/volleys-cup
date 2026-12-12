@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-12T00:29:49Z",
+  "captured_at_utc": "2026-12-12T12:32:41Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -750,20 +750,23 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16004,
-          "name": "Bengals D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 4,
+          "player_id": 4362619,
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
           "eligible_slot_ids": [
-            16,
+            2,
+            3,
+            7,
             20,
-            21
+            21,
+            23
           ],
-          "injury_status": "NORMAL"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4361579,
