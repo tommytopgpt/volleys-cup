@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-11T18:48:53Z",
+  "captured_at_utc": "2026-12-12T00:29:49Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -117,7 +117,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4036133,
@@ -496,7 +496,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4569987,
@@ -656,7 +656,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 2976212,
@@ -747,7 +747,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16004,
@@ -1071,7 +1071,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4832955,
@@ -1250,7 +1250,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16034,
@@ -1356,7 +1356,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4385690,
@@ -1514,7 +1514,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4430027,
@@ -1586,7 +1586,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16026,
@@ -1993,26 +1993,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3126486,
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 25,
-          "lineup_slot_id": 4,
-          "lineup_slot": "WR",
-          "role": "starter",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "QUESTIONABLE"
-        },
-        {
           "player_id": 4426502,
           "name": "Drake London",
           "position": "WR",
@@ -2031,6 +2011,26 @@
             23
           ],
           "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 3916433,
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 30,
+          "lineup_slot_id": 4,
+          "lineup_slot": "WR",
+          "role": "starter",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4576297,
@@ -2085,11 +2085,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4373678,
-          "name": "Khalil Shakir",
+          "player_id": 4428331,
+          "name": "Rashee Rice",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 2,
+          "pro_team_id": 12,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2160,11 +2160,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3916433,
-          "name": "Jakobi Meyers",
+          "player_id": 3126486,
+          "name": "Deebo Samuel Sr.",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 30,
+          "pro_team_id": 25,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2180,11 +2180,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4428331,
-          "name": "Rashee Rice",
+          "player_id": 4373678,
+          "name": "Khalil Shakir",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 12,
+          "pro_team_id": 2,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2392,7 +2392,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16019,
@@ -3099,8 +3099,8 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685702,
-          "name": "Quinshon Judkins",
+          "player_id": 5081397,
+          "name": "Dylan Sampson",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 5,
@@ -3115,7 +3115,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4426388,
@@ -3230,8 +3230,8 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 5081397,
-          "name": "Dylan Sampson",
+          "player_id": 4685702,
+          "name": "Quinshon Judkins",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 5,
@@ -3246,7 +3246,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 3116389,
