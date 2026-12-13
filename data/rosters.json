@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-13T12:37:29Z",
+  "captured_at_utc": "2026-12-13T18:26:26Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -241,7 +241,7 @@
             21,
             23
           ],
-          "injury_status": "DOUBTFUL"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4430539,
@@ -861,7 +861,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         }
       ]
     },
@@ -908,11 +908,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3929630,
-          "name": "Saquon Barkley",
+          "player_id": 4912274,
+          "name": "Sione Vaki",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 21,
+          "pro_team_id": 8,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1112,11 +1112,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4912274,
-          "name": "Sione Vaki",
+          "player_id": 3929630,
+          "name": "Saquon Barkley",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 8,
+          "pro_team_id": 21,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2529,11 +2529,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429795,
-          "name": "Jahmyr Gibbs",
+          "player_id": 4682745,
+          "name": "Jaylen Wright",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 8,
+          "pro_team_id": 15,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -2545,7 +2545,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4361370,
@@ -2676,25 +2676,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 2576336,
-          "name": "Ameer Abdullah",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 30,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
           "player_id": 4882093,
           "name": "Bhayshul Tuten",
           "position": "RB",
@@ -2712,6 +2693,25 @@
             23
           ],
           "injury_status": "QUESTIONABLE"
+        },
+        {
+          "player_id": 4429795,
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 8,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "OUT"
         },
         {
           "player_id": 4688813,
@@ -2795,11 +2795,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4890973,
-          "name": "Ashton Jeanty",
+          "player_id": 4568490,
+          "name": "RJ Harvey",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 13,
+          "pro_team_id": 7,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -2924,11 +2924,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4568490,
-          "name": "RJ Harvey",
+          "player_id": 4890973,
+          "name": "Ashton Jeanty",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 7,
+          "pro_team_id": 13,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2976,7 +2976,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4723086,
@@ -3014,7 +3014,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4372016,
