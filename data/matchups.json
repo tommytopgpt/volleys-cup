@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-13T14:34:06Z",
+  "captured_at_utc": "2026-12-13T17:22:34Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -168,7 +168,7 @@
         "espn_team_id": 3,
         "points": 0.0,
         "live_points": 5.5,
-        "projected_final_points": 102.19,
+        "projected_final_points": 102.18,
         "players": [
           {
             "player_id": 3915511,
@@ -392,7 +392,7 @@
         "espn_team_id": 8,
         "points": 0.0,
         "live_points": 17.8,
-        "projected_final_points": 120.68,
+        "projected_final_points": 123.24,
         "players": [
           {
             "player_id": 3046779,
@@ -409,10 +409,10 @@
             "points": 0.0
           },
           {
-            "player_id": 3929630,
-            "name": "Saquon Barkley",
+            "player_id": 4912274,
+            "name": "Sione Vaki",
             "slot": "RB",
-            "pro_team_id": 21,
+            "pro_team_id": 8,
             "points": 0.0
           },
           {
@@ -543,7 +543,7 @@
         "espn_team_id": 6,
         "points": 0.0,
         "live_points": 0.0,
-        "projected_final_points": 93.22,
+        "projected_final_points": 93.35,
         "players": [
           {
             "player_id": 4426348,
@@ -621,7 +621,7 @@
         "espn_team_id": 7,
         "points": 0.0,
         "live_points": 0.0,
-        "projected_final_points": 113.68,
+        "projected_final_points": 113.72,
         "players": [
           {
             "player_id": 4685720,
@@ -694,7 +694,7 @@
         "espn_team_id": 9,
         "points": 0.0,
         "live_points": 7.3,
-        "projected_final_points": 111.44,
+        "projected_final_points": 111.18,
         "players": [
           {
             "player_id": 4360310,
@@ -772,7 +772,7 @@
         "espn_team_id": 11,
         "points": 0.0,
         "live_points": 11.0,
-        "projected_final_points": 91.09,
+        "projected_final_points": 101.66,
         "players": [
           {
             "player_id": 4837248,
@@ -789,10 +789,10 @@
             "points": 0.0
           },
           {
-            "player_id": 4429795,
-            "name": "Jahmyr Gibbs",
+            "player_id": 4682745,
+            "name": "Jaylen Wright",
             "slot": "RB",
-            "pro_team_id": 8,
+            "pro_team_id": 15,
             "points": 0.0
           },
           {
