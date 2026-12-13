@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-13T00:38:23Z",
+  "captured_at_utc": "2026-12-13T12:37:29Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -139,11 +139,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16023,
-          "name": "Steelers D/ST",
+          "player_id": -16001,
+          "name": "Falcons D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 23,
+          "pro_team_id": 1,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -171,11 +171,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4711533,
-          "name": "Ollie Gordon II",
+          "player_id": 4608686,
+          "name": "Kyle Monangai",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 15,
+          "pro_team_id": 3,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -187,7 +187,23 @@
             21,
             23
           ],
-          "injury_status": "DOUBTFUL"
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": -16023,
+          "name": "Steelers D/ST",
+          "position": "D/ST",
+          "position_id": 16,
+          "pro_team_id": 23,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            16,
+            20,
+            21
+          ],
+          "injury_status": "NORMAL"
         },
         {
           "player_id": 4678008,
@@ -209,11 +225,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4608686,
-          "name": "Kyle Monangai",
+          "player_id": 4711533,
+          "name": "Ollie Gordon II",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 3,
+          "pro_team_id": 15,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -225,7 +241,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "DOUBTFUL"
         },
         {
           "player_id": 4430539,
@@ -245,26 +261,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4569603,
-          "name": "Malik Washington",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 15,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4361432,
@@ -429,11 +425,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16025,
-          "name": "49ers D/ST",
+          "player_id": -16002,
+          "name": "Bills D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 25,
+          "pro_team_id": 2,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -2572,11 +2568,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 16737,
-          "name": "Mike Evans",
+          "player_id": 4239993,
+          "name": "Tee Higgins",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 4,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2589,7 +2585,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4572680,
@@ -2643,11 +2639,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4432620,
-          "name": "Parker Washington",
+          "player_id": 16737,
+          "name": "Mike Evans",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 30,
+          "pro_team_id": 25,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2660,23 +2656,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
-        },
-        {
-          "player_id": -16012,
-          "name": "Chiefs D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 12,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            16,
-            20,
-            21
-          ],
-          "injury_status": "NORMAL"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 14880,
@@ -2692,6 +2672,25 @@
             7,
             20,
             21
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 2576336,
+          "name": "Ameer Abdullah",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 30,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
           ],
           "injury_status": "ACTIVE"
         },
@@ -2735,11 +2734,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4239993,
-          "name": "Tee Higgins",
+          "player_id": 4432620,
+          "name": "Parker Washington",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 4,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2752,7 +2751,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4431452,
@@ -2796,11 +2795,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4259545,
-          "name": "D'Andre Swift",
+          "player_id": 4890973,
+          "name": "Ashton Jeanty",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 3,
+          "pro_team_id": 13,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -2812,7 +2811,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 3916148,
@@ -2874,11 +2873,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4360248,
-          "name": "Kyle Pitts Sr.",
+          "player_id": 3117256,
+          "name": "Dalton Schultz",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 1,
+          "pro_team_id": 34,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2890,7 +2889,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16005,
@@ -2925,11 +2924,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4890973,
-          "name": "Ashton Jeanty",
+          "player_id": 4568490,
+          "name": "RJ Harvey",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 13,
+          "pro_team_id": 7,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2961,11 +2960,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4568490,
-          "name": "RJ Harvey",
+          "player_id": 4259545,
+          "name": "D'Andre Swift",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 7,
+          "pro_team_id": 3,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2977,7 +2976,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4723086,
@@ -2999,31 +2998,30 @@
           "injury_status": "OUT"
         },
         {
-          "player_id": 4372016,
-          "name": "Jaylen Waddle",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 7,
+          "player_id": 4360248,
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "position_id": 4,
+          "pro_team_id": 1,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
           "eligible_slot_ids": [
-            3,
-            4,
             5,
+            6,
             7,
             20,
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4428718,
-          "name": "Tre Tucker",
+          "player_id": 4372016,
+          "name": "Jaylen Waddle",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 13,
+          "pro_team_id": 7,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
