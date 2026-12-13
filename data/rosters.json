@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-12T12:32:41Z",
+  "captured_at_utc": "2026-12-13T00:38:23Z",
   "espn_matchup_period": 14,
   "team_count": 12,
   "player_count": 173,
@@ -865,7 +865,7 @@
             21,
             23
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "QUESTIONABLE"
         }
       ]
     },
@@ -2033,7 +2033,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4576297,
@@ -2660,7 +2660,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": -16012,
@@ -3212,11 +3212,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4879194,
-          "name": "Josh Cameron",
+          "player_id": 15818,
+          "name": "Keenan Allen",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 30,
+          "pro_team_id": 25,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -3227,8 +3227,7 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
           "injury_status": "ACTIVE"
         },
@@ -3312,11 +3311,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 15818,
-          "name": "Keenan Allen",
+          "player_id": 4879194,
+          "name": "Josh Cameron",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -3327,7 +3326,8 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         }
