@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-13T17:22:34Z",
+  "captured_at_utc": "2026-12-13T20:25:41Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -16,8 +16,8 @@
       "home": {
         "espn_team_id": 10,
         "points": 0.0,
-        "live_points": 0.0,
-        "projected_final_points": 98.97,
+        "live_points": 49.1,
+        "projected_final_points": 101.73,
         "players": [
           {
             "player_id": 3918298,
@@ -27,18 +27,18 @@
             "points": 0.0
           },
           {
-            "player_id": 4890973,
-            "name": "Ashton Jeanty",
+            "player_id": 4568490,
+            "name": "RJ Harvey",
             "slot": "RB",
-            "pro_team_id": 13,
-            "points": 0.0
+            "pro_team_id": 7,
+            "points": 7.4
           },
           {
             "player_id": 3916148,
             "name": "Tony Pollard",
             "slot": "RB",
             "pro_team_id": 10,
-            "points": 0.0
+            "points": 6.0
           },
           {
             "player_id": 4710855,
@@ -52,34 +52,34 @@
             "name": "Luther Burden III",
             "slot": "WR",
             "pro_team_id": 3,
-            "points": 0.0
+            "points": 13.1
           },
           {
             "player_id": 3117256,
             "name": "Dalton Schultz",
             "slot": "TE",
             "pro_team_id": 34,
-            "points": 0.0
+            "points": 4.6
           },
           {
             "player_id": -16005,
             "name": "Browns D/ST",
             "slot": "D/ST",
             "pro_team_id": 5,
-            "points": 0.0
+            "points": 10.0
           },
           {
             "player_id": 4571557,
             "name": "Spencer Shrader",
             "slot": "K",
             "pro_team_id": 11,
-            "points": 0.0
+            "points": 8.0
           },
           {
-            "player_id": 4568490,
-            "name": "RJ Harvey",
+            "player_id": 4890973,
+            "name": "Ashton Jeanty",
             "slot": "FLEX",
-            "pro_team_id": 7,
+            "pro_team_id": 13,
             "points": 0.0
           }
         ],
@@ -89,15 +89,15 @@
       "away": {
         "espn_team_id": 1,
         "points": 0.0,
-        "live_points": 0.0,
-        "projected_final_points": 104.11,
+        "live_points": 48.22,
+        "projected_final_points": 104.88,
         "players": [
           {
             "player_id": 4360698,
             "name": "Joe Milton III",
             "slot": "QB",
             "pro_team_id": 21,
-            "points": 0.0
+            "points": 1.72
           },
           {
             "player_id": 4047365,
@@ -118,28 +118,28 @@
             "name": "Nico Collins",
             "slot": "WR",
             "pro_team_id": 34,
-            "points": 0.0
+            "points": 11.8
           },
           {
             "player_id": 4429615,
             "name": "Zay Flowers",
             "slot": "WR",
             "pro_team_id": 33,
-            "points": 0.0
+            "points": 16.8
           },
           {
             "player_id": 5083076,
             "name": "Harold Fannin Jr.",
             "slot": "TE",
             "pro_team_id": 5,
-            "points": 0.0
+            "points": 11.9
           },
           {
             "player_id": -16034,
             "name": "Texans D/ST",
             "slot": "D/ST",
             "pro_team_id": 34,
-            "points": 0.0
+            "points": 6.0
           },
           {
             "player_id": 4249087,
@@ -167,22 +167,22 @@
       "home": {
         "espn_team_id": 3,
         "points": 0.0,
-        "live_points": 5.5,
-        "projected_final_points": 102.18,
+        "live_points": 63.2,
+        "projected_final_points": 99.03,
         "players": [
           {
             "player_id": 3915511,
             "name": "Joe Burrow",
             "slot": "QB",
             "pro_team_id": 4,
-            "points": 0.0
+            "points": 13.6
           },
           {
             "player_id": 4596448,
             "name": "Bucky Irving",
             "slot": "RB",
             "pro_team_id": 27,
-            "points": 0.0
+            "points": 7.4
           },
           {
             "player_id": 4569173,
@@ -210,28 +210,28 @@
             "name": "Sam LaPorta",
             "slot": "TE",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 4.3
           },
           {
             "player_id": -16027,
             "name": "Buccaneers D/ST",
             "slot": "D/ST",
             "pro_team_id": 27,
-            "points": 0.0
+            "points": 11.0
           },
           {
             "player_id": 4689936,
             "name": "Jake Bates",
             "slot": "K",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 9.0
           },
           {
             "player_id": 4870653,
             "name": "KC Concepcion",
             "slot": "FLEX",
             "pro_team_id": 5,
-            "points": 0.0
+            "points": 12.4
           }
         ],
         "gm_id": 5,
@@ -240,8 +240,8 @@
       "away": {
         "espn_team_id": 2,
         "points": 0.0,
-        "live_points": 0.0,
-        "projected_final_points": 113.02,
+        "live_points": 14.2,
+        "projected_final_points": 86.43,
         "players": [
           {
             "player_id": 4361741,
@@ -255,14 +255,14 @@
             "name": "Audric Estime",
             "slot": "RB",
             "pro_team_id": 18,
-            "points": 0.0
+            "points": 0.8
           },
           {
             "player_id": 4567048,
             "name": "Kenneth Walker III",
             "slot": "RB",
             "pro_team_id": 12,
-            "points": 0.0
+            "points": 9.1
           },
           {
             "player_id": 4241478,
@@ -276,7 +276,7 @@
             "name": "Stefon Diggs",
             "slot": "WR",
             "pro_team_id": 28,
-            "points": 0.0
+            "points": 4.3
           },
           {
             "player_id": 4432665,
@@ -318,15 +318,15 @@
       "home": {
         "espn_team_id": 4,
         "points": 0.0,
-        "live_points": 10.5,
-        "projected_final_points": 111.69,
+        "live_points": 43.96,
+        "projected_final_points": 114.53,
         "players": [
           {
             "player_id": 3139477,
             "name": "Patrick Mahomes",
             "slot": "QB",
             "pro_team_id": 12,
-            "points": 0.0
+            "points": 13.76
           },
           {
             "player_id": 4429096,
@@ -347,14 +347,14 @@
             "name": "Carnell Tate",
             "slot": "WR",
             "pro_team_id": 10,
-            "points": 0.0
+            "points": 11.4
           },
           {
             "player_id": 4431299,
             "name": "Rome Odunze",
             "slot": "WR",
             "pro_team_id": 3,
-            "points": 0.0
+            "points": 8.3
           },
           {
             "player_id": 3040151,
@@ -391,36 +391,36 @@
       "away": {
         "espn_team_id": 8,
         "points": 0.0,
-        "live_points": 17.8,
-        "projected_final_points": 123.24,
+        "live_points": 97.68,
+        "projected_final_points": 129.67,
         "players": [
           {
             "player_id": 3046779,
             "name": "Jared Goff",
             "slot": "QB",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 23.88
           },
           {
             "player_id": 4702555,
             "name": "Jonah Coleman",
             "slot": "RB",
             "pro_team_id": 7,
-            "points": 0.0
+            "points": 3.6
           },
           {
             "player_id": 4912274,
             "name": "Sione Vaki",
             "slot": "RB",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 5.4
           },
           {
             "player_id": 4362628,
             "name": "Ja'Marr Chase",
             "slot": "WR",
             "pro_team_id": 4,
-            "points": 0.0
+            "points": 11.5
           },
           {
             "player_id": 4262921,
@@ -434,7 +434,7 @@
             "name": "Travis Kelce",
             "slot": "TE",
             "pro_team_id": 12,
-            "points": 0.0
+            "points": 17.8
           },
           {
             "player_id": -16013,
@@ -455,7 +455,7 @@
             "name": "Amon-Ra St. Brown",
             "slot": "FLEX",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 17.7
           }
         ],
         "gm_id": 2,
@@ -469,15 +469,15 @@
       "home": {
         "espn_team_id": 5,
         "points": 0.0,
-        "live_points": 8.2,
-        "projected_final_points": 90.9,
+        "live_points": 56.46,
+        "projected_final_points": 84.2,
         "players": [
           {
             "player_id": 4432577,
             "name": "C.J. Stroud",
             "slot": "QB",
             "pro_team_id": 34,
-            "points": 0.0
+            "points": 12.46
           },
           {
             "player_id": 3042519,
@@ -491,14 +491,14 @@
             "name": "Woody Marks",
             "slot": "RB",
             "pro_team_id": 34,
-            "points": 0.0
+            "points": 5.1
           },
           {
             "player_id": 4426502,
             "name": "Drake London",
             "slot": "WR",
             "pro_team_id": 1,
-            "points": 0.0
+            "points": 17.7
           },
           {
             "player_id": 3916433,
@@ -519,21 +519,21 @@
             "name": "Panthers D/ST",
             "slot": "D/ST",
             "pro_team_id": 29,
-            "points": 0.0
+            "points": 4.0
           },
           {
             "player_id": 5081335,
             "name": "Drew Stevens",
             "slot": "K",
             "pro_team_id": 28,
-            "points": 0.0
+            "points": 7.0
           },
           {
             "player_id": 4428331,
             "name": "Rashee Rice",
             "slot": "FLEX",
             "pro_team_id": 12,
-            "points": 0.0
+            "points": 2.0
           }
         ],
         "gm_id": 1,
@@ -542,29 +542,29 @@
       "away": {
         "espn_team_id": 6,
         "points": 0.0,
-        "live_points": 0.0,
-        "projected_final_points": 93.35,
+        "live_points": 48.38,
+        "projected_final_points": 78.78,
         "players": [
           {
             "player_id": 4426348,
             "name": "Jayden Daniels",
             "slot": "QB",
             "pro_team_id": 28,
-            "points": 0.0
+            "points": 5.28
           },
           {
             "player_id": 4362238,
             "name": "Chase Brown",
             "slot": "RB",
             "pro_team_id": 4,
-            "points": 0.0
+            "points": 18.0
           },
           {
             "player_id": 4239996,
             "name": "Travis Etienne Jr.",
             "slot": "RB",
             "pro_team_id": 18,
-            "points": 0.0
+            "points": 6.1
           },
           {
             "player_id": 4047650,
@@ -578,21 +578,21 @@
             "name": "Tetairoa McMillan",
             "slot": "WR",
             "pro_team_id": 29,
-            "points": 0.0
+            "points": 13.2
           },
           {
             "player_id": 4360635,
             "name": "Chig Okonkwo",
             "slot": "TE",
             "pro_team_id": 28,
-            "points": 0.0
+            "points": 1.6
           },
           {
             "player_id": -16003,
             "name": "Bears D/ST",
             "slot": "D/ST",
             "pro_team_id": 3,
-            "points": 0.0
+            "points": 2.0
           },
           {
             "player_id": 5082424,
@@ -606,7 +606,7 @@
             "name": "Denzel Boston",
             "slot": "FLEX",
             "pro_team_id": 5,
-            "points": 0.0
+            "points": 2.2
           }
         ],
         "gm_id": 3,
@@ -620,43 +620,43 @@
       "home": {
         "espn_team_id": 7,
         "points": 0.0,
-        "live_points": 0.0,
-        "projected_final_points": 113.72,
+        "live_points": 107.54,
+        "projected_final_points": 151.94,
         "players": [
           {
             "player_id": 4685720,
             "name": "Bryce Young",
             "slot": "QB",
             "pro_team_id": 29,
-            "points": 0.0
+            "points": 26.54
           },
           {
             "player_id": 4241416,
             "name": "Chuba Hubbard",
             "slot": "RB",
             "pro_team_id": 29,
-            "points": 0.0
+            "points": 29.7
           },
           {
             "player_id": 4242335,
             "name": "Jonathan Taylor",
             "slot": "RB",
             "pro_team_id": 11,
-            "points": 0.0
+            "points": 19.7
           },
           {
             "player_id": 4869645,
             "name": "Caleb Douglas",
             "slot": "WR",
             "pro_team_id": 15,
-            "points": 0.0
+            "points": 10.9
           },
           {
             "player_id": 4432708,
             "name": "Marvin Harrison Jr.",
             "slot": "WR",
             "pro_team_id": 34,
-            "points": 0.0
+            "points": 3.7
           },
           {
             "player_id": 4361050,
@@ -670,14 +670,14 @@
             "name": "Broncos D/ST",
             "slot": "D/ST",
             "pro_team_id": 7,
-            "points": 0.0
+            "points": 2.0
           },
           {
             "player_id": 2971573,
             "name": "Ka'imi Fairbairn",
             "slot": "K",
             "pro_team_id": 34,
-            "points": 0.0
+            "points": 15.0
           },
           {
             "player_id": 4426385,
@@ -693,8 +693,8 @@
       "away": {
         "espn_team_id": 9,
         "points": 0.0,
-        "live_points": 7.3,
-        "projected_final_points": 111.18,
+        "live_points": 29.9,
+        "projected_final_points": 96.03,
         "players": [
           {
             "player_id": 4360310,
@@ -708,7 +708,7 @@
             "name": "Bijan Robinson",
             "slot": "RB",
             "pro_team_id": 1,
-            "points": 0.0
+            "points": 4.5
           },
           {
             "player_id": 4379399,
@@ -722,7 +722,7 @@
             "name": "Emeka Egbuka",
             "slot": "WR",
             "pro_team_id": 27,
-            "points": 0.0
+            "points": 2.8
           },
           {
             "player_id": 4701936,
@@ -743,7 +743,7 @@
             "name": "Falcons D/ST",
             "slot": "D/ST",
             "pro_team_id": 1,
-            "points": 0.0
+            "points": 2.0
           },
           {
             "player_id": 17372,
@@ -757,7 +757,7 @@
             "name": "Kyle Monangai",
             "slot": "FLEX",
             "pro_team_id": 3,
-            "points": 0.0
+            "points": 13.3
           }
         ],
         "gm_id": 13,
@@ -771,8 +771,8 @@
       "home": {
         "espn_team_id": 11,
         "points": 0.0,
-        "live_points": 11.0,
-        "projected_final_points": 101.66,
+        "live_points": 71.2,
+        "projected_final_points": 121.82,
         "players": [
           {
             "player_id": 4837248,
@@ -786,28 +786,28 @@
             "name": "Breece Hall",
             "slot": "RB",
             "pro_team_id": 20,
-            "points": 0.0
+            "points": 6.6
           },
           {
             "player_id": 4682745,
             "name": "Jaylen Wright",
             "slot": "RB",
             "pro_team_id": 15,
-            "points": 0.0
+            "points": 12.7
           },
           {
             "player_id": 4361370,
             "name": "Chris Olave",
             "slot": "WR",
             "pro_team_id": 18,
-            "points": 0.0
+            "points": 19.5
           },
           {
             "player_id": 4239993,
             "name": "Tee Higgins",
             "slot": "WR",
             "pro_team_id": 4,
-            "points": 0.0
+            "points": 4.4
           },
           {
             "player_id": 4572680,
@@ -828,7 +828,7 @@
             "name": "Jason Sanders",
             "slot": "K",
             "pro_team_id": 20,
-            "points": 0.0
+            "points": 17.0
           },
           {
             "player_id": 16737,
@@ -844,36 +844,36 @@
       "away": {
         "espn_team_id": 12,
         "points": 0.0,
-        "live_points": 0.0,
-        "projected_final_points": 101.46,
+        "live_points": 82.18,
+        "projected_final_points": 123.23,
         "players": [
           {
             "player_id": 4431611,
             "name": "Caleb Williams",
             "slot": "QB",
             "pro_team_id": 3,
-            "points": 0.0
+            "points": 15.28
           },
           {
             "player_id": 3043078,
             "name": "Derrick Henry",
             "slot": "RB",
             "pro_team_id": 33,
-            "points": 0.0
+            "points": 8.2
           },
           {
             "player_id": 5081397,
             "name": "Dylan Sampson",
             "slot": "RB",
             "pro_team_id": 5,
-            "points": 0.0
+            "points": 13.1
           },
           {
             "player_id": 4426388,
             "name": "Jameson Williams",
             "slot": "WR",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 25.7
           },
           {
             "player_id": 4430878,
@@ -887,21 +887,21 @@
             "name": "Mike Gesicki",
             "slot": "TE",
             "pro_team_id": 4,
-            "points": 0.0
+            "points": 4.9
           },
           {
             "player_id": -16021,
             "name": "Eagles D/ST",
             "slot": "D/ST",
             "pro_team_id": 21,
-            "points": 0.0
+            "points": 4.0
           },
           {
             "player_id": 4360234,
             "name": "Evan McPherson",
             "slot": "K",
             "pro_team_id": 4,
-            "points": 0.0
+            "points": 11.0
           },
           {
             "player_id": 15818,
