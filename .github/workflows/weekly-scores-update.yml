@@ -1,0 +1,33 @@
+name: Update weekly scoring archive
+on:
+  schedule:
+    - cron: '50 13 * 9-12 2'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: weekly-scoring-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Backfill and validate completed weeks
+        env:
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+        run: python scripts/update_weekly_scores.py
+      - name: Publish archive
+        run: |
+          git add data/weekly_scores.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'volleys-cup-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update finalized weekly scores'
+          git pull --rebase
+          git push
