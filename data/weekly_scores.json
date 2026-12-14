@@ -1,0 +1,1413 @@
+{
+  "schema_version": 1,
+  "league_id": 822887247,
+  "season": 2026,
+  "through_week": 13,
+  "source": "ESPN finalized regular-season matchups",
+  "scores": [
+    {
+      "week": 1,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 12,
+      "points": 99.3,
+      "points_against": 128.76
+    },
+    {
+      "week": 1,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 18,
+      "points": 77.84,
+      "points_against": 125.26
+    },
+    {
+      "week": 1,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 13,
+      "points": 119.26,
+      "points_against": 109.02
+    },
+    {
+      "week": 1,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 8,
+      "points": 79.66,
+      "points_against": 113.0
+    },
+    {
+      "week": 1,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 5,
+      "points": 113.0,
+      "points_against": 79.66
+    },
+    {
+      "week": 1,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 19,
+      "points": 148.0,
+      "points_against": 97.76
+    },
+    {
+      "week": 1,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 17,
+      "points": 135.72,
+      "points_against": 106.76
+    },
+    {
+      "week": 1,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 1,
+      "points": 128.76,
+      "points_against": 99.3
+    },
+    {
+      "week": 1,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 3,
+      "points": 109.02,
+      "points_against": 119.26
+    },
+    {
+      "week": 1,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 11,
+      "points": 106.76,
+      "points_against": 135.72
+    },
+    {
+      "week": 1,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 2,
+      "points": 125.26,
+      "points_against": 77.84
+    },
+    {
+      "week": 1,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 9,
+      "points": 97.76,
+      "points_against": 148.0
+    },
+    {
+      "week": 2,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 19,
+      "points": 90.56,
+      "points_against": 133.7
+    },
+    {
+      "week": 2,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 5,
+      "points": 131.88,
+      "points_against": 69.68
+    },
+    {
+      "week": 2,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 12,
+      "points": 81.44,
+      "points_against": 93.22
+    },
+    {
+      "week": 2,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 2,
+      "points": 69.68,
+      "points_against": 131.88
+    },
+    {
+      "week": 2,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 17,
+      "points": 132.38,
+      "points_against": 87.68
+    },
+    {
+      "week": 2,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 18,
+      "points": 124.28,
+      "points_against": 112.52
+    },
+    {
+      "week": 2,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 13,
+      "points": 81.42,
+      "points_against": 99.86
+    },
+    {
+      "week": 2,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 3,
+      "points": 93.22,
+      "points_against": 81.44
+    },
+    {
+      "week": 2,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 11,
+      "points": 99.86,
+      "points_against": 81.42
+    },
+    {
+      "week": 2,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 8,
+      "points": 87.68,
+      "points_against": 132.38
+    },
+    {
+      "week": 2,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 9,
+      "points": 112.52,
+      "points_against": 124.28
+    },
+    {
+      "week": 2,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 1,
+      "points": 133.7,
+      "points_against": 90.56
+    },
+    {
+      "week": 3,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 3,
+      "points": 129.54,
+      "points_against": 119.36
+    },
+    {
+      "week": 3,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 17,
+      "points": 99.76,
+      "points_against": 100.04
+    },
+    {
+      "week": 3,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 1,
+      "points": 119.36,
+      "points_against": 129.54
+    },
+    {
+      "week": 3,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 9,
+      "points": 62.98,
+      "points_against": 107.68
+    },
+    {
+      "week": 3,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 13,
+      "points": 85.14,
+      "points_against": 121.42
+    },
+    {
+      "week": 3,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 5,
+      "points": 107.68,
+      "points_against": 62.98
+    },
+    {
+      "week": 3,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 12,
+      "points": 92.76,
+      "points_against": 89.88
+    },
+    {
+      "week": 3,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 11,
+      "points": 89.88,
+      "points_against": 92.76
+    },
+    {
+      "week": 3,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 8,
+      "points": 121.42,
+      "points_against": 85.14
+    },
+    {
+      "week": 3,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 2,
+      "points": 100.04,
+      "points_against": 99.76
+    },
+    {
+      "week": 3,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 19,
+      "points": 78.46,
+      "points_against": 127.04
+    },
+    {
+      "week": 3,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 18,
+      "points": 127.04,
+      "points_against": 78.46
+    },
+    {
+      "week": 4,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 18,
+      "points": 78.3,
+      "points_against": 112.42
+    },
+    {
+      "week": 4,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 13,
+      "points": 83.18,
+      "points_against": 123.38
+    },
+    {
+      "week": 4,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 11,
+      "points": 129.54,
+      "points_against": 111.42
+    },
+    {
+      "week": 4,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 19,
+      "points": 98.52,
+      "points_against": 126.58
+    },
+    {
+      "week": 4,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 12,
+      "points": 146.66,
+      "points_against": 94.98
+    },
+    {
+      "week": 4,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 17,
+      "points": 114.52,
+      "points_against": 94.7
+    },
+    {
+      "week": 4,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 3,
+      "points": 111.42,
+      "points_against": 129.54
+    },
+    {
+      "week": 4,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 8,
+      "points": 94.98,
+      "points_against": 146.66
+    },
+    {
+      "week": 4,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 2,
+      "points": 123.38,
+      "points_against": 83.18
+    },
+    {
+      "week": 4,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 9,
+      "points": 94.7,
+      "points_against": 114.52
+    },
+    {
+      "week": 4,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 1,
+      "points": 112.42,
+      "points_against": 78.3
+    },
+    {
+      "week": 4,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 5,
+      "points": 126.58,
+      "points_against": 98.52
+    },
+    {
+      "week": 5,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 11,
+      "points": 108.64,
+      "points_against": 163.16
+    },
+    {
+      "week": 5,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 12,
+      "points": 108.94,
+      "points_against": 115.18
+    },
+    {
+      "week": 5,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 8,
+      "points": 129.46,
+      "points_against": 91.86
+    },
+    {
+      "week": 5,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 18,
+      "points": 132.1,
+      "points_against": 101.0
+    },
+    {
+      "week": 5,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 3,
+      "points": 91.86,
+      "points_against": 129.46
+    },
+    {
+      "week": 5,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 13,
+      "points": 102.36,
+      "points_against": 86.22
+    },
+    {
+      "week": 5,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 1,
+      "points": 163.16,
+      "points_against": 108.64
+    },
+    {
+      "week": 5,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 2,
+      "points": 115.18,
+      "points_against": 108.94
+    },
+    {
+      "week": 5,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 9,
+      "points": 86.22,
+      "points_against": 102.36
+    },
+    {
+      "week": 5,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 19,
+      "points": 106.6,
+      "points_against": 126.82
+    },
+    {
+      "week": 5,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 5,
+      "points": 101.0,
+      "points_against": 132.1
+    },
+    {
+      "week": 5,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 17,
+      "points": 126.82,
+      "points_against": 106.6
+    },
+    {
+      "week": 6,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 5,
+      "points": 103.72,
+      "points_against": 88.12
+    },
+    {
+      "week": 6,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 3,
+      "points": 75.52,
+      "points_against": 82.8
+    },
+    {
+      "week": 6,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 2,
+      "points": 82.8,
+      "points_against": 75.52
+    },
+    {
+      "week": 6,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 1,
+      "points": 88.12,
+      "points_against": 103.72
+    },
+    {
+      "week": 6,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 11,
+      "points": 139.94,
+      "points_against": 106.4
+    },
+    {
+      "week": 6,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 12,
+      "points": 116.96,
+      "points_against": 89.3
+    },
+    {
+      "week": 6,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 8,
+      "points": 106.4,
+      "points_against": 139.94
+    },
+    {
+      "week": 6,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 9,
+      "points": 89.3,
+      "points_against": 116.96
+    },
+    {
+      "week": 6,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 19,
+      "points": 106.64,
+      "points_against": 61.88
+    },
+    {
+      "week": 6,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 18,
+      "points": 99.18,
+      "points_against": 109.4
+    },
+    {
+      "week": 6,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 17,
+      "points": 109.4,
+      "points_against": 99.18
+    },
+    {
+      "week": 6,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 13,
+      "points": 61.88,
+      "points_against": 106.64
+    },
+    {
+      "week": 7,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 8,
+      "points": 112.42,
+      "points_against": 90.06
+    },
+    {
+      "week": 7,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 11,
+      "points": 102.32,
+      "points_against": 139.44
+    },
+    {
+      "week": 7,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 9,
+      "points": 65.52,
+      "points_against": 85.62
+    },
+    {
+      "week": 7,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 17,
+      "points": 94.28,
+      "points_against": 84.4
+    },
+    {
+      "week": 7,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 1,
+      "points": 90.06,
+      "points_against": 112.42
+    },
+    {
+      "week": 7,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 3,
+      "points": 85.62,
+      "points_against": 65.52
+    },
+    {
+      "week": 7,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 2,
+      "points": 139.44,
+      "points_against": 102.32
+    },
+    {
+      "week": 7,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 19,
+      "points": 127.42,
+      "points_against": 106.5
+    },
+    {
+      "week": 7,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 18,
+      "points": 100.48,
+      "points_against": 138.3
+    },
+    {
+      "week": 7,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 5,
+      "points": 84.4,
+      "points_against": 94.28
+    },
+    {
+      "week": 7,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 13,
+      "points": 138.3,
+      "points_against": 100.48
+    },
+    {
+      "week": 7,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 12,
+      "points": 106.5,
+      "points_against": 127.42
+    },
+    {
+      "week": 8,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 17,
+      "points": 100.2,
+      "points_against": 93.94
+    },
+    {
+      "week": 8,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 8,
+      "points": 104.04,
+      "points_against": 107.52
+    },
+    {
+      "week": 8,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 19,
+      "points": 77.98,
+      "points_against": 93.1
+    },
+    {
+      "week": 8,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 13,
+      "points": 123.58,
+      "points_against": 120.0
+    },
+    {
+      "week": 8,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 2,
+      "points": 107.52,
+      "points_against": 104.04
+    },
+    {
+      "week": 8,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 11,
+      "points": 103.56,
+      "points_against": 138.06
+    },
+    {
+      "week": 8,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 9,
+      "points": 138.06,
+      "points_against": 103.56
+    },
+    {
+      "week": 8,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 18,
+      "points": 108.08,
+      "points_against": 131.96
+    },
+    {
+      "week": 8,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 5,
+      "points": 120.0,
+      "points_against": 123.58
+    },
+    {
+      "week": 8,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 1,
+      "points": 93.94,
+      "points_against": 100.2
+    },
+    {
+      "week": 8,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 12,
+      "points": 131.96,
+      "points_against": 108.08
+    },
+    {
+      "week": 8,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 3,
+      "points": 93.1,
+      "points_against": 77.98
+    },
+    {
+      "week": 9,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 2,
+      "points": 75.7,
+      "points_against": 109.1
+    },
+    {
+      "week": 9,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 1,
+      "points": 109.1,
+      "points_against": 75.7
+    },
+    {
+      "week": 9,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 18,
+      "points": 107.56,
+      "points_against": 103.86
+    },
+    {
+      "week": 9,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 12,
+      "points": 111.44,
+      "points_against": 70.84
+    },
+    {
+      "week": 9,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 9,
+      "points": 136.58,
+      "points_against": 131.08
+    },
+    {
+      "week": 9,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 8,
+      "points": 131.08,
+      "points_against": 136.58
+    },
+    {
+      "week": 9,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 19,
+      "points": 107.06,
+      "points_against": 72.92
+    },
+    {
+      "week": 9,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 5,
+      "points": 70.84,
+      "points_against": 111.44
+    },
+    {
+      "week": 9,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 17,
+      "points": 117.58,
+      "points_against": 81.18
+    },
+    {
+      "week": 9,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 13,
+      "points": 81.18,
+      "points_against": 117.58
+    },
+    {
+      "week": 9,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 3,
+      "points": 103.86,
+      "points_against": 107.56
+    },
+    {
+      "week": 9,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 11,
+      "points": 72.92,
+      "points_against": 107.06
+    },
+    {
+      "week": 10,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 13,
+      "points": 86.64,
+      "points_against": 123.94
+    },
+    {
+      "week": 10,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 9,
+      "points": 143.82,
+      "points_against": 83.86
+    },
+    {
+      "week": 10,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 5,
+      "points": 115.26,
+      "points_against": 85.16
+    },
+    {
+      "week": 10,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 3,
+      "points": 85.16,
+      "points_against": 115.26
+    },
+    {
+      "week": 10,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 19,
+      "points": 123.0,
+      "points_against": 91.66
+    },
+    {
+      "week": 10,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 2,
+      "points": 83.86,
+      "points_against": 143.82
+    },
+    {
+      "week": 10,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 18,
+      "points": 128.22,
+      "points_against": 96.64
+    },
+    {
+      "week": 10,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 17,
+      "points": 97.82,
+      "points_against": 122.92
+    },
+    {
+      "week": 10,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 1,
+      "points": 123.94,
+      "points_against": 86.64
+    },
+    {
+      "week": 10,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 12,
+      "points": 122.92,
+      "points_against": 97.82
+    },
+    {
+      "week": 10,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 11,
+      "points": 96.64,
+      "points_against": 128.22
+    },
+    {
+      "week": 10,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 8,
+      "points": 91.66,
+      "points_against": 123.0
+    },
+    {
+      "week": 11,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 9,
+      "points": 99.9,
+      "points_against": 74.3
+    },
+    {
+      "week": 11,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 19,
+      "points": 136.96,
+      "points_against": 97.3
+    },
+    {
+      "week": 11,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 17,
+      "points": 101.26,
+      "points_against": 95.56
+    },
+    {
+      "week": 11,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 11,
+      "points": 106.7,
+      "points_against": 91.3
+    },
+    {
+      "week": 11,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 18,
+      "points": 105.36,
+      "points_against": 92.96
+    },
+    {
+      "week": 11,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 1,
+      "points": 74.3,
+      "points_against": 99.9
+    },
+    {
+      "week": 11,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 5,
+      "points": 91.3,
+      "points_against": 106.7
+    },
+    {
+      "week": 11,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 13,
+      "points": 105.14,
+      "points_against": 74.34
+    },
+    {
+      "week": 11,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 12,
+      "points": 74.34,
+      "points_against": 105.14
+    },
+    {
+      "week": 11,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 3,
+      "points": 95.56,
+      "points_against": 101.26
+    },
+    {
+      "week": 11,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 8,
+      "points": 92.96,
+      "points_against": 105.36
+    },
+    {
+      "week": 11,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 2,
+      "points": 97.3,
+      "points_against": 136.96
+    },
+    {
+      "week": 12,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 12,
+      "points": 107.34,
+      "points_against": 99.1
+    },
+    {
+      "week": 12,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 18,
+      "points": 100.22,
+      "points_against": 113.24
+    },
+    {
+      "week": 12,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 13,
+      "points": 72.8,
+      "points_against": 135.62
+    },
+    {
+      "week": 12,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 8,
+      "points": 122.24,
+      "points_against": 128.72
+    },
+    {
+      "week": 12,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 5,
+      "points": 128.72,
+      "points_against": 122.24
+    },
+    {
+      "week": 12,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 19,
+      "points": 130.06,
+      "points_against": 111.8
+    },
+    {
+      "week": 12,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 17,
+      "points": 114.74,
+      "points_against": 97.96
+    },
+    {
+      "week": 12,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 1,
+      "points": 99.1,
+      "points_against": 107.34
+    },
+    {
+      "week": 12,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 3,
+      "points": 135.62,
+      "points_against": 72.8
+    },
+    {
+      "week": 12,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 11,
+      "points": 97.96,
+      "points_against": 114.74
+    },
+    {
+      "week": 12,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 2,
+      "points": 113.24,
+      "points_against": 100.22
+    },
+    {
+      "week": 12,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 9,
+      "points": 111.8,
+      "points_against": 130.06
+    },
+    {
+      "week": 13,
+      "espn_team_id": 5,
+      "gm_id": 1,
+      "team": "Screaming Alpacas",
+      "opponent_gm_id": 19,
+      "points": 126.92,
+      "points_against": 58.18
+    },
+    {
+      "week": 13,
+      "espn_team_id": 8,
+      "gm_id": 2,
+      "team": "Duck's Ducks",
+      "opponent_gm_id": 5,
+      "points": 145.02,
+      "points_against": 79.04
+    },
+    {
+      "week": 13,
+      "espn_team_id": 6,
+      "gm_id": 3,
+      "team": "The Sloths",
+      "opponent_gm_id": 12,
+      "points": 74.4,
+      "points_against": 52.56
+    },
+    {
+      "week": 13,
+      "espn_team_id": 3,
+      "gm_id": 5,
+      "team": "Lord Commander Krumbs XVIII",
+      "opponent_gm_id": 2,
+      "points": 79.04,
+      "points_against": 145.02
+    },
+    {
+      "week": 13,
+      "espn_team_id": 7,
+      "gm_id": 8,
+      "team": "Low Country Cougars",
+      "opponent_gm_id": 17,
+      "points": 122.66,
+      "points_against": 145.6
+    },
+    {
+      "week": 13,
+      "espn_team_id": 2,
+      "gm_id": 9,
+      "team": "Damn S3xy gOATs",
+      "opponent_gm_id": 18,
+      "points": 106.42,
+      "points_against": 73.48
+    },
+    {
+      "week": 13,
+      "espn_team_id": 11,
+      "gm_id": 11,
+      "team": "Westside Wolves",
+      "opponent_gm_id": 13,
+      "points": 76.78,
+      "points_against": 94.26
+    },
+    {
+      "week": 13,
+      "espn_team_id": 12,
+      "gm_id": 12,
+      "team": "💩 Bees",
+      "opponent_gm_id": 3,
+      "points": 52.56,
+      "points_against": 74.4
+    },
+    {
+      "week": 13,
+      "espn_team_id": 9,
+      "gm_id": 13,
+      "team": "Bedford Bulls",
+      "opponent_gm_id": 11,
+      "points": 94.26,
+      "points_against": 76.78
+    },
+    {
+      "week": 13,
+      "espn_team_id": 4,
+      "gm_id": 17,
+      "team": "Brunswick Torenados",
+      "opponent_gm_id": 8,
+      "points": 145.6,
+      "points_against": 122.66
+    },
+    {
+      "week": 13,
+      "espn_team_id": 10,
+      "gm_id": 18,
+      "team": "Williamsburg Squirrels",
+      "opponent_gm_id": 9,
+      "points": 73.48,
+      "points_against": 106.42
+    },
+    {
+      "week": 13,
+      "espn_team_id": 1,
+      "gm_id": 19,
+      "team": "Fort Greene Foxes",
+      "opponent_gm_id": 1,
+      "points": 58.18,
+      "points_against": 126.92
+    }
+  ]
+}
