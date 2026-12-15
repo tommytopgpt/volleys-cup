@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-15T13:02:17Z",
+  "captured_at_utc": "2026-12-15T18:46:38Z",
   "espn_matchup_period": 15,
   "team_count": 12,
-  "player_count": 173,
+  "player_count": 170,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -597,11 +597,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4569682,
-          "name": "Audric Estime",
+          "player_id": 4361579,
+          "name": "Javonte Williams",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 18,
+          "pro_team_id": 6,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -613,7 +613,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4567048,
@@ -655,11 +655,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 2976212,
-          "name": "Stefon Diggs",
+          "player_id": 4600981,
+          "name": "Pat Bryant",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 28,
+          "pro_team_id": 7,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -692,22 +692,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": -16030,
-          "name": "Jaguars D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 30,
-          "lineup_slot_id": 16,
-          "lineup_slot": "D/ST",
-          "role": "starter",
-          "eligible_slot_ids": [
-            16,
-            20,
-            21
-          ],
-          "injury_status": "NORMAL"
         },
         {
           "player_id": 4686361,
@@ -746,11 +730,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4362619,
-          "name": "Chris Rodriguez Jr.",
+          "player_id": 4569682,
+          "name": "Audric Estime",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 30,
+          "pro_team_id": 18,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -765,11 +749,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4361579,
-          "name": "Javonte Williams",
+          "player_id": 4361529,
+          "name": "Isiah Pacheco",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 6,
+          "pro_team_id": 8,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -781,7 +765,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4696044,
@@ -825,11 +809,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4600981,
-          "name": "Pat Bryant",
+          "player_id": 2976212,
+          "name": "Stefon Diggs",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 7,
+          "pro_team_id": 28,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -837,25 +821,6 @@
             3,
             4,
             5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4361529,
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 8,
-          "lineup_slot_id": 21,
-          "lineup_slot": "IR",
-          "role": "ir",
-          "eligible_slot_ids": [
-            2,
-            3,
             7,
             20,
             21,
@@ -1174,11 +1139,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685382,
-          "name": "Omarion Hampton",
+          "player_id": 4430737,
+          "name": "Kyren Williams",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 24,
+          "pro_team_id": 14,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1193,11 +1158,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4258173,
-          "name": "Nico Collins",
+          "player_id": 4612826,
+          "name": "Ladd McConkey",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 34,
+          "pro_team_id": 24,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1213,11 +1178,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429615,
-          "name": "Zay Flowers",
+          "player_id": 4258173,
+          "name": "Nico Collins",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 33,
+          "pro_team_id": 34,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1268,11 +1233,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4249087,
-          "name": "Matt Gay",
+          "player_id": 3953687,
+          "name": "Brandon Aubrey",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 13,
+          "pro_team_id": 6,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -1284,11 +1249,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4612826,
-          "name": "Ladd McConkey",
+          "player_id": 4429615,
+          "name": "Zay Flowers",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 24,
+          "pro_team_id": 33,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -1304,11 +1269,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3953687,
-          "name": "Brandon Aubrey",
+          "player_id": 4249087,
+          "name": "Matt Gay",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 6,
+          "pro_team_id": 13,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1339,11 +1304,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4430737,
-          "name": "Kyren Williams",
+          "player_id": 4685382,
+          "name": "Omarion Hampton",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 14,
+          "pro_team_id": 24,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1516,11 +1481,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4430027,
-          "name": "Sam LaPorta",
+          "player_id": 4431459,
+          "name": "Tyler Warren",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 8,
+          "pro_team_id": 11,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -1535,11 +1500,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16027,
-          "name": "Buccaneers D/ST",
+          "player_id": -16026,
+          "name": "Seahawks D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 27,
+          "pro_team_id": 26,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -1588,11 +1553,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16026,
-          "name": "Seahawks D/ST",
+          "player_id": -16027,
+          "name": "Buccaneers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 26,
+          "pro_team_id": 27,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1604,30 +1569,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4035538,
-          "name": "David Montgomery",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 34,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "INJURY_RESERVE"
-        },
-        {
-          "player_id": 4431459,
-          "name": "Tyler Warren",
+          "player_id": 4430027,
+          "name": "Sam LaPorta",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 11,
+          "pro_team_id": 8,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
