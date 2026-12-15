@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-14T15:08:40Z",
+  "captured_at_utc": "2026-12-15T02:52:31Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -240,8 +240,8 @@
       "away": {
         "espn_team_id": 2,
         "points": 0.0,
-        "live_points": 56.88,
-        "projected_final_points": 74.78,
+        "live_points": 71.88,
+        "projected_final_points": 75.83,
         "players": [
           {
             "player_id": 4361741,
@@ -290,14 +290,14 @@
             "name": "Jaguars D/ST",
             "slot": "D/ST",
             "pro_team_id": 30,
-            "points": 0.0
+            "points": 10.0
           },
           {
             "player_id": 4686361,
             "name": "Cam Little",
             "slot": "K",
             "pro_team_id": 30,
-            "points": 0.0
+            "points": 5.0
           },
           {
             "player_id": 4248528,
@@ -469,8 +469,8 @@
       "home": {
         "espn_team_id": 5,
         "points": 0.0,
-        "live_points": 69.56,
-        "projected_final_points": 79.88,
+        "live_points": 77.56,
+        "projected_final_points": 82.72,
         "players": [
           {
             "player_id": 4432577,
@@ -505,7 +505,7 @@
             "name": "Jakobi Meyers",
             "slot": "WR",
             "pro_team_id": 30,
-            "points": 0.0
+            "points": 8.0
           },
           {
             "player_id": 4576297,
@@ -542,8 +542,8 @@
       "away": {
         "espn_team_id": 6,
         "points": 0.0,
-        "live_points": 72.56,
-        "projected_final_points": 80.73,
+        "live_points": 78.46,
+        "projected_final_points": 82.54,
         "players": [
           {
             "player_id": 4426348,
@@ -571,7 +571,7 @@
             "name": "DK Metcalf",
             "slot": "WR",
             "pro_team_id": 23,
-            "points": 0.0
+            "points": 5.9
           },
           {
             "player_id": 4685472,
@@ -693,15 +693,15 @@
       "away": {
         "espn_team_id": 9,
         "points": 0.0,
-        "live_points": 93.9,
-        "projected_final_points": 118.02,
+        "live_points": 100.58,
+        "projected_final_points": 112.64,
         "players": [
           {
             "player_id": 4360310,
             "name": "Trevor Lawrence",
             "slot": "QB",
             "pro_team_id": 30,
-            "points": 0.0
+            "points": 0.68
           },
           {
             "player_id": 4430807,
@@ -750,7 +750,7 @@
             "name": "Chris Boswell",
             "slot": "K",
             "pro_team_id": 23,
-            "points": 0.0
+            "points": 6.0
           },
           {
             "player_id": 4608686,
