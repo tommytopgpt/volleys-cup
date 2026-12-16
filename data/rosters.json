@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-15T18:46:38Z",
+  "captured_at_utc": "2026-12-16T00:36:44Z",
   "espn_matchup_period": 15,
   "team_count": 12,
-  "player_count": 170,
+  "player_count": 169,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -1883,11 +1883,11 @@
       "espn_team_id": 5,
       "players": [
         {
-          "player_id": 4432577,
-          "name": "C.J. Stroud",
+          "player_id": 2577417,
+          "name": "Dak Prescott",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 34,
+          "pro_team_id": 6,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -1919,11 +1919,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429059,
-          "name": "Woody Marks",
+          "player_id": 4373626,
+          "name": "Tyler Allgeier",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 34,
+          "pro_team_id": 22,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1938,11 +1938,31 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4426502,
-          "name": "Drake London",
+          "player_id": 3126486,
+          "name": "Deebo Samuel Sr.",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 1,
+          "pro_team_id": 25,
+          "lineup_slot_id": 4,
+          "lineup_slot": "WR",
+          "role": "starter",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "QUESTIONABLE"
+        },
+        {
+          "player_id": 4373678,
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 2,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1958,31 +1978,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3916433,
-          "name": "Jakobi Meyers",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 30,
-          "lineup_slot_id": 4,
-          "lineup_slot": "WR",
-          "role": "starter",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4576297,
-          "name": "AJ Barner",
+          "player_id": 4361307,
+          "name": "Trey McBride",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 26,
+          "pro_team_id": 22,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2030,11 +2030,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4428331,
-          "name": "Rashee Rice",
+          "player_id": 4426502,
+          "name": "Drake London",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 12,
+          "pro_team_id": 1,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2050,11 +2050,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 2577417,
-          "name": "Dak Prescott",
+          "player_id": 4432577,
+          "name": "C.J. Stroud",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 6,
+          "pro_team_id": 34,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2067,92 +2067,14 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4373626,
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 22,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4361307,
-          "name": "Trey McBride",
-          "position": "TE",
-          "position_id": 4,
-          "pro_team_id": 22,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            5,
-            6,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 3126486,
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 25,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4373678,
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 2,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
           "player_id": 4870808,
           "name": "Jeremiyah Love",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 22,
-          "lineup_slot_id": 21,
-          "lineup_slot": "IR",
-          "role": "ir",
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
           "eligible_slot_ids": [
             2,
             3,
@@ -2163,6 +2085,65 @@
             25
           ],
           "injury_status": "INJURY_RESERVE"
+        },
+        {
+          "player_id": 4429059,
+          "name": "Woody Marks",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 34,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 3916433,
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 30,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4428331,
+          "name": "Rashee Rice",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 12,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
         }
       ]
     },
