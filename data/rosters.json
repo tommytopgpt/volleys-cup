@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-16T00:36:44Z",
+  "captured_at_utc": "2026-12-16T06:14:35Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 169,
@@ -2867,7 +2867,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4688380,
