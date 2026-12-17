@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-17T12:09:49Z",
+  "captured_at_utc": "2026-12-17T23:58:39Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 170,
@@ -324,7 +324,7 @@
             20,
             21
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4429096,
@@ -762,7 +762,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4241985,
@@ -1336,7 +1336,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4385690,
@@ -1416,7 +1416,7 @@
             20,
             21
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4596448,
@@ -1454,7 +1454,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 3915416,
@@ -1683,7 +1683,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4869645,
@@ -1704,7 +1704,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4241389,
@@ -1965,7 +1965,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4373678,
@@ -2378,7 +2378,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 3929645,
@@ -2483,11 +2483,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4361370,
-          "name": "Chris Olave",
+          "player_id": 16737,
+          "name": "Mike Evans",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 18,
+          "pro_team_id": 25,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2523,11 +2523,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4243331,
-          "name": "Cade Otton",
+          "player_id": 4372780,
+          "name": "Tommy Tremble",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 27,
+          "pro_team_id": 29,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2574,11 +2574,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4432620,
-          "name": "Parker Washington",
+          "player_id": 4361370,
+          "name": "Chris Olave",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 30,
+          "pro_team_id": 18,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2591,7 +2591,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16016,
@@ -2666,11 +2666,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 16737,
-          "name": "Mike Evans",
+          "player_id": 4432620,
+          "name": "Parker Washington",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2683,7 +2683,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4431452,
@@ -2762,7 +2762,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4710855,
@@ -2782,7 +2782,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4685278,
@@ -3197,7 +3197,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 5081432,
