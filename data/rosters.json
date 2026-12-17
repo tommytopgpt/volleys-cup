@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-16T18:06:53Z",
+  "captured_at_utc": "2026-12-17T00:01:54Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 170,
@@ -136,7 +136,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16001,
@@ -168,7 +168,7 @@
             20,
             21
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4608686,
@@ -613,7 +613,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4567048,
@@ -691,7 +691,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16004,
@@ -869,6 +869,25 @@
           "injury_status": "ACTIVE"
         },
         {
+          "player_id": 4575131,
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 28,
+          "lineup_slot_id": 2,
+          "lineup_slot": "RB",
+          "role": "starter",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
           "player_id": 4702555,
           "name": "Jonah Coleman",
           "position": "RB",
@@ -887,25 +906,6 @@
             25
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4912274,
-          "name": "Sione Vaki",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 8,
-          "lineup_slot_id": 2,
-          "lineup_slot": "RB",
-          "role": "starter",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4362628,
@@ -967,11 +967,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16013,
-          "name": "Raiders D/ST",
+          "player_id": -16014,
+          "name": "Rams D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 13,
+          "pro_team_id": 14,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -1019,11 +1019,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16014,
-          "name": "Rams D/ST",
+          "player_id": -16013,
+          "name": "Raiders D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 14,
+          "pro_team_id": 13,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1074,25 +1074,6 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4575131,
-          "name": "Jacory Croskey-Merritt",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 28,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
           "player_id": 3929630,
           "name": "Saquon Barkley",
           "position": "RB",
@@ -1110,6 +1091,25 @@
             23
           ],
           "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4912274,
+          "name": "Sione Vaki",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 8,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "QUESTIONABLE"
         }
       ]
     },
@@ -1152,7 +1152,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4685382,
@@ -1230,7 +1230,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16009,
@@ -1282,7 +1282,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4249087,
@@ -1336,7 +1336,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4385690,
@@ -1724,7 +1724,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4361050,
@@ -2276,11 +2276,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16003,
-          "name": "Bears D/ST",
+          "player_id": -16019,
+          "name": "Giants D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 3,
+          "pro_team_id": 19,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -2309,11 +2309,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4832800,
-          "name": "Denzel Boston",
+          "player_id": 4426354,
+          "name": "George Pickens",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 5,
+          "pro_team_id": 6,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2324,17 +2324,16 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16019,
-          "name": "Giants D/ST",
+          "player_id": -16003,
+          "name": "Bears D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 19,
+          "pro_team_id": 3,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2401,11 +2400,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4426354,
-          "name": "George Pickens",
+          "player_id": 4832800,
+          "name": "Denzel Boston",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 6,
+          "pro_team_id": 5,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2416,9 +2415,10 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         }
       ]
     },
@@ -2461,7 +2461,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4429795,
@@ -2762,7 +2762,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4710855,
@@ -2782,7 +2782,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4685278,
@@ -2821,7 +2821,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16005,
