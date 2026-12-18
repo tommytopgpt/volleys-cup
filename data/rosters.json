@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-17T23:58:39Z",
+  "captured_at_utc": "2026-12-18T06:13:12Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 170,
@@ -139,11 +139,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": -16001,
-          "name": "Falcons D/ST",
+          "player_id": -16023,
+          "name": "Steelers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 1,
+          "pro_team_id": 23,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -190,11 +190,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16023,
-          "name": "Steelers D/ST",
+          "player_id": -16001,
+          "name": "Falcons D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 23,
+          "pro_team_id": 1,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1965,7 +1965,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4373678,
@@ -2292,11 +2292,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 5082424,
-          "name": "Dominic Zvada",
+          "player_id": 4869461,
+          "name": "Trey Smack",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 19,
+          "pro_team_id": 9,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -2500,7 +2500,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4239993,
