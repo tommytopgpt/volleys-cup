@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-18T06:13:12Z",
+  "captured_at_utc": "2026-12-18T12:11:39Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 170,
@@ -2610,11 +2610,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 14880,
-          "name": "Kirk Cousins",
+          "player_id": 4432577,
+          "name": "C.J. Stroud",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 16,
+          "pro_team_id": 34,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
