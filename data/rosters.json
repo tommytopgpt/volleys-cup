@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-19T17:58:09Z",
+  "captured_at_utc": "2026-12-19T23:55:32Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 170,
@@ -25,11 +25,11 @@
       "espn_team_id": 9,
       "players": [
         {
-          "player_id": 4360310,
-          "name": "Trevor Lawrence",
+          "player_id": 3912547,
+          "name": "Sam Darnold",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 30,
+          "pro_team_id": 26,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -39,7 +39,7 @@
             20,
             21
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4430807,
@@ -190,20 +190,21 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16001,
-          "name": "Falcons D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 1,
+          "player_id": 4360310,
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "position_id": 1,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
           "eligible_slot_ids": [
-            16,
+            0,
+            7,
             20,
             21
           ],
-          "injury_status": "NORMAL"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4678008,
@@ -1090,7 +1091,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4912274,
@@ -1454,7 +1455,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 3915416,
@@ -1683,7 +1684,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4869645,
