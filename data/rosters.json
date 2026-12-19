@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-19T00:00:01Z",
+  "captured_at_utc": "2026-12-19T17:58:09Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 170,
@@ -1419,11 +1419,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4596448,
-          "name": "Bucky Irving",
+          "player_id": 4601080,
+          "name": "Raheim Sanders",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 27,
+          "pro_team_id": 5,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1435,7 +1435,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4569173,
