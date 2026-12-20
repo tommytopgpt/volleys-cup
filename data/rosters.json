@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-20T06:05:02Z",
+  "captured_at_utc": "2026-12-20T18:13:44Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 170,
@@ -155,11 +155,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 17372,
-          "name": "Chris Boswell",
+          "player_id": 2985659,
+          "name": "Wil Lutz",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 23,
+          "pro_team_id": 7,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -168,7 +168,7 @@
             20,
             21
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4608686,
@@ -242,7 +242,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4430539,
@@ -2061,6 +2061,22 @@
           "injury_status": "ACTIVE"
         },
         {
+          "player_id": -16008,
+          "name": "Lions D/ST",
+          "position": "D/ST",
+          "position_id": 16,
+          "pro_team_id": 8,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            16,
+            20,
+            21
+          ],
+          "injury_status": "NORMAL"
+        },
+        {
           "player_id": 2577417,
           "name": "Dak Prescott",
           "position": "QB",
@@ -2115,25 +2131,6 @@
             25
           ],
           "injury_status": "INJURY_RESERVE"
-        },
-        {
-          "player_id": 4429059,
-          "name": "Woody Marks",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 34,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
         },
         {
           "player_id": 3916433,
@@ -2419,7 +2416,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         }
       ]
     },
@@ -3198,7 +3195,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 5081432,
@@ -3219,7 +3216,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4360438,
