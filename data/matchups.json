@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 15,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-21T14:13:55Z",
+  "captured_at_utc": "2026-12-21T19:53:43Z",
   "matchup_count": 5,
   "teams_in_matchups": 10,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -16,8 +16,8 @@
       "home": {
         "espn_team_id": 1,
         "points": 0.0,
-        "live_points": 91.34,
-        "projected_final_points": 91.34,
+        "live_points": 121.84,
+        "projected_final_points": 121.84,
         "players": [
           {
             "player_id": 4038941,
@@ -34,25 +34,25 @@
             "points": 17.0
           },
           {
-            "player_id": 4685382,
-            "name": "Omarion Hampton",
+            "player_id": 4430737,
+            "name": "Kyren Williams",
             "slot": "RB",
-            "pro_team_id": 24,
-            "points": 6.6
+            "pro_team_id": 14,
+            "points": 12.4
           },
           {
-            "player_id": 4612826,
-            "name": "Ladd McConkey",
+            "player_id": 4569618,
+            "name": "Garrett Wilson",
             "slot": "WR",
-            "pro_team_id": 24,
-            "points": 2.8
+            "pro_team_id": 20,
+            "points": 15.7
           },
           {
-            "player_id": 4258173,
-            "name": "Nico Collins",
+            "player_id": 4429615,
+            "name": "Zay Flowers",
             "slot": "WR",
-            "pro_team_id": 34,
-            "points": 6.2
+            "pro_team_id": 33,
+            "points": 7.4
           },
           {
             "player_id": 5083076,
@@ -69,18 +69,18 @@
             "points": 8.0
           },
           {
-            "player_id": 3953687,
-            "name": "Brandon Aubrey",
+            "player_id": 4249087,
+            "name": "Matt Gay",
             "slot": "K",
-            "pro_team_id": 6,
-            "points": 6.0
+            "pro_team_id": 13,
+            "points": 14.0
           },
           {
-            "player_id": 4429615,
-            "name": "Zay Flowers",
+            "player_id": 4038441,
+            "name": "Justice Hill",
             "slot": "FLEX",
             "pro_team_id": 33,
-            "points": 7.4
+            "points": 10.0
           }
         ],
         "gm_id": 19,
