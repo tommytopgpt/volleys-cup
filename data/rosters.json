@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-21T06:29:28Z",
+  "captured_at_utc": "2026-12-22T00:05:33Z",
   "espn_matchup_period": 15,
   "team_count": 12,
   "player_count": 170,
@@ -1156,11 +1156,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4685382,
-          "name": "Omarion Hampton",
+          "player_id": 4430737,
+          "name": "Kyren Williams",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 24,
+          "pro_team_id": 14,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1175,11 +1175,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4612826,
-          "name": "Ladd McConkey",
+          "player_id": 4569618,
+          "name": "Garrett Wilson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 24,
+          "pro_team_id": 20,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1195,11 +1195,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4258173,
-          "name": "Nico Collins",
+          "player_id": 4429615,
+          "name": "Zay Flowers",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 34,
+          "pro_team_id": 33,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1250,50 +1250,14 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 3953687,
-          "name": "Brandon Aubrey",
-          "position": "K",
-          "position_id": 5,
-          "pro_team_id": 6,
-          "lineup_slot_id": 17,
-          "lineup_slot": "K",
-          "role": "starter",
-          "eligible_slot_ids": [
-            17,
-            20,
-            21
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4429615,
-          "name": "Zay Flowers",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 33,
-          "lineup_slot_id": 23,
-          "lineup_slot": "FLEX",
-          "role": "starter",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
           "player_id": 4249087,
           "name": "Matt Gay",
           "position": "K",
           "position_id": 5,
           "pro_team_id": 13,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
+          "lineup_slot_id": 17,
+          "lineup_slot": "K",
+          "role": "starter",
           "eligible_slot_ids": [
             17,
             20,
@@ -1307,9 +1271,9 @@
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 33,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
+          "lineup_slot_id": 23,
+          "lineup_slot": "FLEX",
+          "role": "starter",
           "eligible_slot_ids": [
             2,
             3,
@@ -1321,11 +1285,27 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4430737,
-          "name": "Kyren Williams",
+          "player_id": 3953687,
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "position_id": 5,
+          "pro_team_id": 6,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            17,
+            20,
+            21
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4685382,
+          "name": "Omarion Hampton",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 14,
+          "pro_team_id": 24,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1359,11 +1339,31 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4569618,
-          "name": "Garrett Wilson",
+          "player_id": 4612826,
+          "name": "Ladd McConkey",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 20,
+          "pro_team_id": 24,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4258173,
+          "name": "Nico Collins",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 34,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2038,7 +2038,7 @@
             21,
             25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4426502,
