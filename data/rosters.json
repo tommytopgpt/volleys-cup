@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-22T12:16:04Z",
+  "captured_at_utc": "2026-12-22T18:13:45Z",
   "espn_matchup_period": 16,
   "team_count": 12,
   "player_count": 170,
@@ -204,7 +204,7 @@
             20,
             21
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4678008,
@@ -242,7 +242,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4430539,
@@ -763,7 +763,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4241985,
@@ -1110,7 +1110,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         }
       ]
     },
@@ -1417,7 +1417,7 @@
             20,
             21
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4601080,
@@ -1894,11 +1894,11 @@
       "espn_team_id": 5,
       "players": [
         {
-          "player_id": 4426338,
-          "name": "Bo Nix",
+          "player_id": 2577417,
+          "name": "Dak Prescott",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 7,
+          "pro_team_id": 6,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -1907,6 +1907,25 @@
             7,
             20,
             21
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 3042519,
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 16,
+          "lineup_slot_id": 2,
+          "lineup_slot": "RB",
+          "role": "starter",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
           ],
           "injury_status": "ACTIVE"
         },
@@ -1930,30 +1949,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4373626,
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 22,
-          "lineup_slot_id": 2,
-          "lineup_slot": "RB",
-          "role": "starter",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 3126486,
-          "name": "Deebo Samuel Sr.",
+          "player_id": 4426502,
+          "name": "Drake London",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 1,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2008,11 +2008,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16012,
-          "name": "Chiefs D/ST",
+          "player_id": -16008,
+          "name": "Lions D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 12,
+          "pro_team_id": 8,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -2041,11 +2041,11 @@
           "injury_status": "INJURY_RESERVE"
         },
         {
-          "player_id": 4426502,
-          "name": "Drake London",
+          "player_id": 3126486,
+          "name": "Deebo Samuel Sr.",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 1,
+          "pro_team_id": 25,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2061,11 +2061,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": -16008,
-          "name": "Lions D/ST",
+          "player_id": -16012,
+          "name": "Chiefs D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 8,
+          "pro_team_id": 12,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2077,11 +2077,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 2577417,
-          "name": "Dak Prescott",
+          "player_id": 4426338,
+          "name": "Bo Nix",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 6,
+          "pro_team_id": 7,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2094,27 +2094,8 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3042519,
-          "name": "Aaron Jones Sr.",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 16,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4870808,
-          "name": "Jeremiyah Love",
+          "player_id": 4373626,
+          "name": "Tyler Allgeier",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 22,
@@ -2127,10 +2108,9 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 3916433,
@@ -2151,6 +2131,26 @@
             23
           ],
           "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4870808,
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 22,
+          "lineup_slot_id": 21,
+          "lineup_slot": "IR",
+          "role": "ir",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23,
+            25
+          ],
+          "injury_status": "INJURY_RESERVE"
         }
       ]
     },
@@ -2708,11 +2708,11 @@
       "espn_team_id": 10,
       "players": [
         {
-          "player_id": 3918298,
-          "name": "Josh Allen",
+          "player_id": 4688380,
+          "name": "Cam Ward",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 2,
+          "pro_team_id": 10,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -2763,11 +2763,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4710855,
-          "name": "Konata Mumpfield",
+          "player_id": 4372016,
+          "name": "Jaylen Waddle",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 14,
+          "pro_team_id": 7,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2873,11 +2873,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4688380,
-          "name": "Cam Ward",
+          "player_id": 3918298,
+          "name": "Josh Allen",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 10,
+          "pro_team_id": 2,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2925,7 +2925,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 3117256,
@@ -2947,11 +2947,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4372016,
-          "name": "Jaylen Waddle",
+          "player_id": 4710855,
+          "name": "Konata Mumpfield",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 7,
+          "pro_team_id": 14,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -3176,7 +3176,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 3116389,
