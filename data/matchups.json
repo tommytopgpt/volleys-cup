@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 15,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-22T02:08:29Z",
+  "captured_at_utc": "2026-12-22T04:57:34Z",
   "matchup_count": 5,
   "teams_in_matchups": 10,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -16,8 +16,8 @@
       "home": {
         "espn_team_id": 1,
         "points": 0.0,
-        "live_points": 121.84,
-        "projected_final_points": 121.84,
+        "live_points": 91.34,
+        "projected_final_points": 91.34,
         "players": [
           {
             "player_id": 4038941,
@@ -34,25 +34,25 @@
             "points": 17.0
           },
           {
-            "player_id": 4430737,
-            "name": "Kyren Williams",
+            "player_id": 4685382,
+            "name": "Omarion Hampton",
             "slot": "RB",
-            "pro_team_id": 14,
-            "points": 12.4
+            "pro_team_id": 24,
+            "points": 6.6
           },
           {
-            "player_id": 4569618,
-            "name": "Garrett Wilson",
+            "player_id": 4612826,
+            "name": "Ladd McConkey",
             "slot": "WR",
-            "pro_team_id": 20,
-            "points": 15.7
+            "pro_team_id": 24,
+            "points": 2.8
           },
           {
-            "player_id": 4429615,
-            "name": "Zay Flowers",
+            "player_id": 4258173,
+            "name": "Nico Collins",
             "slot": "WR",
-            "pro_team_id": 33,
-            "points": 7.4
+            "pro_team_id": 34,
+            "points": 6.2
           },
           {
             "player_id": 5083076,
@@ -69,18 +69,18 @@
             "points": 8.0
           },
           {
-            "player_id": 4249087,
-            "name": "Matt Gay",
+            "player_id": 3953687,
+            "name": "Brandon Aubrey",
             "slot": "K",
-            "pro_team_id": 13,
-            "points": 14.0
+            "pro_team_id": 6,
+            "points": 6.0
           },
           {
-            "player_id": 4038441,
-            "name": "Justice Hill",
+            "player_id": 4429615,
+            "name": "Zay Flowers",
             "slot": "FLEX",
             "pro_team_id": 33,
-            "points": 10.0
+            "points": 7.4
           }
         ],
         "gm_id": 19,
@@ -89,15 +89,15 @@
       "away": {
         "espn_team_id": 4,
         "points": 0.0,
-        "live_points": 84.44,
-        "projected_final_points": 96.2,
+        "live_points": 88.96,
+        "projected_final_points": 88.96,
         "players": [
           {
             "player_id": 3139477,
             "name": "Patrick Mahomes",
             "slot": "QB",
             "pro_team_id": 12,
-            "points": 1.94
+            "points": 6.46
           },
           {
             "player_id": 4429096,
@@ -240,8 +240,8 @@
       "away": {
         "espn_team_id": 3,
         "points": 0.0,
-        "live_points": 106.58,
-        "projected_final_points": 114.13,
+        "live_points": 117.58,
+        "projected_final_points": 117.58,
         "players": [
           {
             "player_id": 3915511,
@@ -262,7 +262,7 @@
             "name": "Rhamondre Stevenson",
             "slot": "RB",
             "pro_team_id": 17,
-            "points": 3.4
+            "points": 14.4
           },
           {
             "player_id": 3915416,
@@ -392,7 +392,7 @@
         "espn_team_id": 5,
         "points": 0.0,
         "live_points": 96.34,
-        "projected_final_points": 98.23,
+        "projected_final_points": 96.34,
         "players": [
           {
             "player_id": 4426338,
@@ -693,8 +693,8 @@
       "away": {
         "espn_team_id": 8,
         "points": 0.0,
-        "live_points": 84.38,
-        "projected_final_points": 90.55,
+        "live_points": 87.78,
+        "projected_final_points": 87.78,
         "players": [
           {
             "player_id": 3046779,
@@ -736,7 +736,7 @@
             "name": "Travis Kelce",
             "slot": "TE",
             "pro_team_id": 12,
-            "points": 5.3
+            "points": 8.7
           },
           {
             "player_id": -16014,
