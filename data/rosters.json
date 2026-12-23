@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-23T12:37:14Z",
+  "captured_at_utc": "2026-12-23T22:07:27Z",
   "espn_matchup_period": 16,
   "team_count": 12,
-  "player_count": 171,
+  "player_count": 170,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -870,11 +870,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4575131,
-          "name": "Jacory Croskey-Merritt",
+          "player_id": 4887558,
+          "name": "Emanuel Wilson",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 28,
+          "pro_team_id": 26,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1036,25 +1036,6 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4887558,
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 26,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
           "player_id": 4832955,
           "name": "Emmett Johnson",
           "position": "RB",
@@ -1075,6 +1056,25 @@
           "injury_status": "ACTIVE"
         },
         {
+          "player_id": 4575131,
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 28,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
           "player_id": 3929630,
           "name": "Saquon Barkley",
           "position": "RB",
@@ -1091,7 +1091,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4912274,
@@ -1455,7 +1455,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 3915416,
@@ -1567,7 +1567,7 @@
             23,
             25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16027,
@@ -1865,11 +1865,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 5220680,
-          "name": "Ted Hurst III",
+          "player_id": 4431353,
+          "name": "Xavier Restrepo",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 27,
+          "pro_team_id": 10,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1880,8 +1880,7 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
           "injury_status": "ACTIVE"
         }
@@ -2445,11 +2444,11 @@
       "espn_team_id": 11,
       "players": [
         {
-          "player_id": 4432577,
-          "name": "C.J. Stroud",
+          "player_id": 4429084,
+          "name": "Anthony Richardson Sr.",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 34,
+          "pro_team_id": 11,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -2478,7 +2477,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4429795,
@@ -2627,11 +2626,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4429084,
-          "name": "Anthony Richardson Sr.",
+          "player_id": 4432577,
+          "name": "C.J. Stroud",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 11,
+          "pro_team_id": 34,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2782,11 +2781,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4372016,
-          "name": "Jaylen Waddle",
+          "player_id": 16800,
+          "name": "Davante Adams",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 7,
+          "pro_team_id": 14,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2799,7 +2798,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4685278,
@@ -2822,11 +2821,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3117256,
-          "name": "Dalton Schultz",
+          "player_id": 4723086,
+          "name": "Colston Loveland",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 34,
+          "pro_team_id": 3,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2841,11 +2840,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16005,
-          "name": "Browns D/ST",
+          "player_id": -16018,
+          "name": "Saints D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 5,
+          "pro_team_id": 18,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -2928,11 +2927,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4723086,
-          "name": "Colston Loveland",
+          "player_id": 4360248,
+          "name": "Kyle Pitts Sr.",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 3,
+          "pro_team_id": 1,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2947,17 +2946,18 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4360248,
-          "name": "Kyle Pitts Sr.",
-          "position": "TE",
-          "position_id": 4,
-          "pro_team_id": 1,
+          "player_id": 4372016,
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 7,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
           "eligible_slot_ids": [
+            3,
+            4,
             5,
-            6,
             7,
             20,
             21,
@@ -2984,26 +2984,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 16800,
-          "name": "Davante Adams",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 14,
-          "lineup_slot_id": 21,
-          "lineup_slot": "IR",
-          "role": "ir",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "INJURY_RESERVE"
         }
       ]
     },
