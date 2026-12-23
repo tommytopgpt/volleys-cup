@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-22T18:13:45Z",
+  "captured_at_utc": "2026-12-23T00:05:48Z",
   "espn_matchup_period": 16,
   "team_count": 12,
   "player_count": 170,
@@ -136,7 +136,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16023,
@@ -653,7 +653,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4600981,
@@ -744,7 +744,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4361529,
@@ -843,7 +843,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         }
       ]
     },
@@ -1649,11 +1649,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241416,
-          "name": "Chuba Hubbard",
+          "player_id": 4242335,
+          "name": "Jonathan Taylor",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 29,
+          "pro_team_id": 11,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1747,11 +1747,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16007,
-          "name": "Broncos D/ST",
+          "player_id": -16024,
+          "name": "Chargers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 7,
+          "pro_team_id": 24,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -1779,11 +1779,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4242335,
-          "name": "Jonathan Taylor",
+          "player_id": 4241416,
+          "name": "Chuba Hubbard",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 11,
+          "pro_team_id": 29,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -1798,11 +1798,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16024,
-          "name": "Chargers D/ST",
+          "player_id": -16007,
+          "name": "Broncos D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 24,
+          "pro_team_id": 7,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1927,7 +1927,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4430871,
@@ -3195,7 +3195,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 5081432,
@@ -3216,7 +3216,7 @@
             23,
             25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4360438,
