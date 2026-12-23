@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-23T00:05:48Z",
+  "captured_at_utc": "2026-12-23T12:37:14Z",
   "espn_matchup_period": 16,
   "team_count": 12,
-  "player_count": 170,
+  "player_count": 171,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -1175,11 +1175,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4612826,
-          "name": "Ladd McConkey",
+          "player_id": 4258173,
+          "name": "Nico Collins",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 24,
+          "pro_team_id": 34,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1195,11 +1195,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4258173,
-          "name": "Nico Collins",
+          "player_id": 4429615,
+          "name": "Zay Flowers",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 34,
+          "pro_team_id": 33,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1266,11 +1266,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429615,
-          "name": "Zay Flowers",
+          "player_id": 4569618,
+          "name": "Garrett Wilson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 33,
+          "pro_team_id": 20,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -1359,11 +1359,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4569618,
-          "name": "Garrett Wilson",
+          "player_id": 4612826,
+          "name": "Ladd McConkey",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 20,
+          "pro_team_id": 24,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1687,11 +1687,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4869645,
-          "name": "Caleb Douglas",
+          "player_id": 4241389,
+          "name": "CeeDee Lamb",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 15,
+          "pro_team_id": 6,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1702,17 +1702,16 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241389,
-          "name": "CeeDee Lamb",
+          "player_id": 4429205,
+          "name": "Jordan Addison",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 6,
+          "pro_team_id": 16,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2024,21 +2023,20 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 5081335,
-          "name": "Drew Stevens",
+          "player_id": 2473037,
+          "name": "Jason Myers",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 28,
+          "pro_team_id": 26,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
           "eligible_slot_ids": [
             17,
             20,
-            21,
-            25
+            21
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 3126486,
@@ -2077,11 +2075,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4426338,
-          "name": "Bo Nix",
+          "player_id": 4837248,
+          "name": "Fernando Mendoza",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 7,
+          "pro_team_id": 13,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2089,7 +2087,8 @@
             0,
             7,
             20,
-            21
+            21,
+            25
           ],
           "injury_status": "ACTIVE"
         },
@@ -2105,6 +2104,26 @@
           "eligible_slot_ids": [
             2,
             3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4883647,
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 10,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
             7,
             20,
             21,
@@ -2521,11 +2540,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4372780,
-          "name": "Tommy Tremble",
+          "player_id": 4686728,
+          "name": "Gunnar Helm",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 29,
+          "pro_team_id": 10,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2744,11 +2763,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3916148,
-          "name": "Tony Pollard",
+          "player_id": 4259545,
+          "name": "D'Andre Swift",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 10,
+          "pro_team_id": 3,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -2803,11 +2822,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4360248,
-          "name": "Kyle Pitts Sr.",
+          "player_id": 3117256,
+          "name": "Dalton Schultz",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 1,
+          "pro_team_id": 34,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2854,11 +2873,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4259545,
-          "name": "D'Andre Swift",
+          "player_id": 3916148,
+          "name": "Tony Pollard",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 3,
+          "pro_team_id": 10,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2928,11 +2947,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 3117256,
-          "name": "Dalton Schultz",
+          "player_id": 4360248,
+          "name": "Kyle Pitts Sr.",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 34,
+          "pro_team_id": 1,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
