@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-23T22:07:27Z",
+  "captured_at_utc": "2026-12-24T03:39:07Z",
   "espn_matchup_period": 16,
   "team_count": 12,
   "player_count": 170,
@@ -136,7 +136,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16023,
@@ -692,7 +692,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": -16004,
@@ -1967,11 +1967,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4373678,
-          "name": "Khalil Shakir",
+          "player_id": 4883647,
+          "name": "Elic Ayomanor",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 2,
+          "pro_team_id": 10,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2111,11 +2111,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4883647,
-          "name": "Elic Ayomanor",
+          "player_id": 3916433,
+          "name": "Jakobi Meyers",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 10,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2131,11 +2131,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3916433,
-          "name": "Jakobi Meyers",
+          "player_id": 4373678,
+          "name": "Khalil Shakir",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 30,
+          "pro_team_id": 2,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2558,11 +2558,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16016,
-          "name": "Vikings D/ST",
+          "player_id": -16034,
+          "name": "Texans D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 16,
+          "pro_team_id": 34,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -2626,6 +2626,22 @@
           "injury_status": "NORMAL"
         },
         {
+          "player_id": -16016,
+          "name": "Vikings D/ST",
+          "position": "D/ST",
+          "position_id": 16,
+          "pro_team_id": 16,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            16,
+            20,
+            21
+          ],
+          "injury_status": "NORMAL"
+        },
+        {
           "player_id": 4432577,
           "name": "C.J. Stroud",
           "position": "QB",
@@ -2654,26 +2670,6 @@
           "eligible_slot_ids": [
             2,
             3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4688813,
-          "name": "Josh Downs",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 12,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
             7,
             20,
             21,
@@ -2781,11 +2777,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 16800,
-          "name": "Davante Adams",
+          "player_id": 4372016,
+          "name": "Jaylen Waddle",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 14,
+          "pro_team_id": 7,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2798,7 +2794,7 @@
             21,
             23
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4685278,
@@ -2946,11 +2942,11 @@
           "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4372016,
-          "name": "Jaylen Waddle",
+          "player_id": 16800,
+          "name": "Davante Adams",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 7,
+          "pro_team_id": 14,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2963,7 +2959,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4710855,
