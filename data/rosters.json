@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-24T03:39:07Z",
+  "captured_at_utc": "2026-12-24T22:09:56Z",
   "espn_matchup_period": 16,
   "team_count": 12,
   "player_count": 170,
@@ -204,7 +204,7 @@
             20,
             21
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4678008,
@@ -551,7 +551,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4569587,
@@ -692,7 +692,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16004,
@@ -744,7 +744,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4361529,
@@ -843,7 +843,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         }
       ]
     },
@@ -1153,7 +1153,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4685382,
@@ -1417,7 +1417,7 @@
             20,
             21
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4601080,
@@ -1649,6 +1649,25 @@
           "injury_status": "ACTIVE"
         },
         {
+          "player_id": 4241416,
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 29,
+          "lineup_slot_id": 2,
+          "lineup_slot": "RB",
+          "role": "starter",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
           "player_id": 4242335,
           "name": "Jonathan Taylor",
           "position": "RB",
@@ -1666,25 +1685,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4426385,
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 26,
-          "lineup_slot_id": 2,
-          "lineup_slot": "RB",
-          "role": "starter",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4241389,
@@ -1762,11 +1762,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 2971573,
-          "name": "Ka'imi Fairbairn",
+          "player_id": 3917232,
+          "name": "Tyler Bass",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 34,
+          "pro_team_id": 2,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -1778,11 +1778,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241416,
-          "name": "Chuba Hubbard",
+          "player_id": 4685247,
+          "name": "Braelon Allen",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 29,
+          "pro_team_id": 20,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -1813,11 +1813,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 3917232,
-          "name": "Tyler Bass",
+          "player_id": 2971573,
+          "name": "Ka'imi Fairbairn",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 2,
+          "pro_team_id": 34,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1846,11 +1846,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685247,
-          "name": "Braelon Allen",
+          "player_id": 4426385,
+          "name": "Zach Charbonnet",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 20,
+          "pro_team_id": 26,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1862,7 +1862,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4431353,
@@ -1925,7 +1925,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4430871,
@@ -2168,7 +2168,7 @@
             23,
             25
           ],
-          "injury_status": "INJURY_RESERVE"
+          "injury_status": "QUESTIONABLE"
         }
       ]
     },
@@ -3025,8 +3025,8 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 5081397,
-          "name": "Dylan Sampson",
+          "player_id": 4685702,
+          "name": "Quinshon Judkins",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 5,
@@ -3041,14 +3041,14 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 4426388,
-          "name": "Jameson Williams",
+          "player_id": 5081432,
+          "name": "Antonio Williams",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 8,
+          "pro_team_id": 28,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -3059,7 +3059,8 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         },
@@ -3135,11 +3136,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 15818,
-          "name": "Keenan Allen",
+          "player_id": 4426388,
+          "name": "Jameson Williams",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 8,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -3155,8 +3156,8 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685702,
-          "name": "Quinshon Judkins",
+          "player_id": 5081397,
+          "name": "Dylan Sampson",
           "position": "RB",
           "position_id": 2,
           "pro_team_id": 5,
@@ -3171,7 +3172,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 3116389,
@@ -3190,28 +3191,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
-        },
-        {
-          "player_id": 5081432,
-          "name": "Antonio Williams",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 28,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23,
-            25
-          ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4360438,
@@ -3251,6 +3231,26 @@
             21,
             23,
             25
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 15818,
+          "name": "Keenan Allen",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 25,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23
           ],
           "injury_status": "ACTIVE"
         }
