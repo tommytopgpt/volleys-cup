@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-25T03:19:56Z",
+  "captured_at_utc": "2026-12-25T22:08:53Z",
   "espn_matchup_period": 16,
   "team_count": 12,
   "player_count": 170,
@@ -58,7 +58,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4379399,
@@ -187,7 +187,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4360310,
@@ -242,7 +242,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4430539,
@@ -384,7 +384,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4431299,
@@ -1567,7 +1567,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16027,
@@ -1948,11 +1948,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4426502,
-          "name": "Drake London",
+          "player_id": 4883647,
+          "name": "Elic Ayomanor",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 1,
+          "pro_team_id": 10,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1965,14 +1965,14 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4883647,
-          "name": "Elic Ayomanor",
+          "player_id": 3916433,
+          "name": "Jakobi Meyers",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 10,
+          "pro_team_id": 30,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2039,11 +2039,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3916433,
-          "name": "Jakobi Meyers",
+          "player_id": 4426502,
+          "name": "Drake London",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 30,
+          "pro_team_id": 1,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2056,7 +2056,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "player_id": -16012,
@@ -2128,7 +2128,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4373678,
@@ -2168,7 +2168,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         }
       ]
     },
@@ -2695,7 +2695,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4431452,
@@ -2722,11 +2722,11 @@
       "espn_team_id": 10,
       "players": [
         {
-          "player_id": 4688380,
-          "name": "Cam Ward",
+          "player_id": 3918298,
+          "name": "Josh Allen",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 10,
+          "pro_team_id": 2,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -2887,11 +2887,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3918298,
-          "name": "Josh Allen",
+          "player_id": 4688380,
+          "name": "Cam Ward",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 2,
+          "pro_team_id": 10,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2939,7 +2939,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 16800,
@@ -3041,7 +3041,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 5081432,
