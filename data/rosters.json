@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-26T11:53:27Z",
+  "captured_at_utc": "2026-12-26T21:03:13Z",
   "espn_matchup_period": 16,
   "team_count": 12,
   "player_count": 169,
@@ -42,11 +42,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4430807,
-          "name": "Bijan Robinson",
+          "player_id": 4379399,
+          "name": "James Cook III",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 1,
+          "pro_team_id": 2,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -58,14 +58,14 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4379399,
-          "name": "James Cook III",
+          "player_id": 4711533,
+          "name": "Ollie Gordon II",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 2,
+          "pro_team_id": 15,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -207,11 +207,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4678008,
-          "name": "Jonathon Brooks",
+          "player_id": 4430807,
+          "name": "Bijan Robinson",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 29,
+          "pro_team_id": 1,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -223,14 +223,14 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
-          "player_id": 4711533,
-          "name": "Ollie Gordon II",
+          "player_id": 4678008,
+          "name": "Jonathon Brooks",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 15,
+          "pro_team_id": 29,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2190,7 +2190,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4239996,
