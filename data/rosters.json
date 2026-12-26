@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-25T22:08:53Z",
+  "captured_at_utc": "2026-12-26T03:18:02Z",
   "espn_matchup_period": 16,
   "team_count": 12,
-  "player_count": 170,
+  "player_count": 169,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -747,11 +747,27 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4361529,
-          "name": "Isiah Pacheco",
+          "player_id": -16030,
+          "name": "Jaguars D/ST",
+          "position": "D/ST",
+          "position_id": 16,
+          "pro_team_id": 30,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            16,
+            20,
+            21
+          ],
+          "injury_status": "NORMAL"
+        },
+        {
+          "player_id": 4596448,
+          "name": "Bucky Irving",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 8,
+          "pro_team_id": 27,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -763,7 +779,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4241985,
@@ -822,26 +838,6 @@
             21,
             23,
             25
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 2976212,
-          "name": "Stefon Diggs",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 28,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            3,
-            4,
-            5,
-            7,
-            20,
-            21,
-            23
           ],
           "injury_status": "ACTIVE"
         }
@@ -2039,40 +2035,23 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4426502,
-          "name": "Drake London",
-          "position": "WR",
-          "position_id": 3,
+          "player_id": 4241474,
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "position_id": 2,
           "pro_team_id": 1,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
           "eligible_slot_ids": [
+            2,
             3,
-            4,
-            5,
             7,
             20,
             21,
             23
           ],
-          "injury_status": "OUT"
-        },
-        {
-          "player_id": -16012,
-          "name": "Chiefs D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 12,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            16,
-            20,
-            21
-          ],
-          "injury_status": "NORMAL"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 2577417,
@@ -2088,6 +2067,26 @@
             7,
             20,
             21
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4870808,
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 22,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         },
@@ -2111,11 +2110,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3126486,
-          "name": "Deebo Samuel Sr.",
+          "player_id": 4426502,
+          "name": "Drake London",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 1,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2147,26 +2146,6 @@
             20,
             21,
             23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4870808,
-          "name": "Jeremiyah Love",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 22,
-          "lineup_slot_id": 21,
-          "lineup_slot": "IR",
-          "role": "ir",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23,
-            25
           ],
           "injury_status": "ACTIVE"
         }
@@ -2477,7 +2456,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4429795,
