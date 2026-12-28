@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 16,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-28T02:09:59Z",
+  "captured_at_utc": "2026-12-28T23:23:17Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -167,8 +167,8 @@
       "home": {
         "espn_team_id": 2,
         "points": 0.0,
-        "live_points": 82.7,
-        "projected_final_points": 102.8,
+        "live_points": 103.2,
+        "projected_final_points": 103.2,
         "players": [
           {
             "player_id": 4361741,
@@ -182,7 +182,7 @@
             "name": "Javonte Williams",
             "slot": "RB",
             "pro_team_id": 6,
-            "points": 0.9
+            "points": 5.4
           },
           {
             "player_id": 4567048,
@@ -224,7 +224,7 @@
             "name": "Cam Little",
             "slot": "K",
             "pro_team_id": 30,
-            "points": 2.0
+            "points": 18.0
           },
           {
             "player_id": 4248528,
@@ -240,8 +240,8 @@
       "away": {
         "espn_team_id": 11,
         "points": 0.0,
-        "live_points": 67.62,
-        "projected_final_points": 115.86,
+        "live_points": 71.22,
+        "projected_final_points": 95.56,
         "players": [
           {
             "player_id": 4429084,
@@ -255,7 +255,7 @@
             "name": "Bhayshul Tuten",
             "slot": "RB",
             "pro_team_id": 30,
-            "points": 8.8
+            "points": 11.5
           },
           {
             "player_id": 4429795,
@@ -304,7 +304,7 @@
             "name": "Parker Washington",
             "slot": "FLEX",
             "pro_team_id": 30,
-            "points": 0.0
+            "points": 0.9
           }
         ],
         "gm_id": 11,
@@ -620,8 +620,8 @@
       "home": {
         "espn_team_id": 7,
         "points": 0.0,
-        "live_points": 85.4,
-        "projected_final_points": 108.85,
+        "live_points": 93.3,
+        "projected_final_points": 104.46,
         "players": [
           {
             "player_id": 4036378,
@@ -649,7 +649,7 @@
             "name": "CeeDee Lamb",
             "slot": "WR",
             "pro_team_id": 6,
-            "points": 1.3
+            "points": 9.2
           },
           {
             "player_id": 4429205,
@@ -693,8 +693,8 @@
       "away": {
         "espn_team_id": 5,
         "points": 0.0,
-        "live_points": 75.14,
-        "projected_final_points": 89.92,
+        "live_points": 79.34,
+        "projected_final_points": 86.92,
         "players": [
           {
             "player_id": 4837248,
@@ -729,7 +729,7 @@
             "name": "Jakobi Meyers",
             "slot": "WR",
             "pro_team_id": 30,
-            "points": 9.4
+            "points": 13.6
           },
           {
             "player_id": 4361307,
@@ -844,8 +844,8 @@
       "away": {
         "espn_team_id": 6,
         "points": 0.0,
-        "live_points": 57.12,
-        "projected_final_points": 71.25,
+        "live_points": 80.92,
+        "projected_final_points": 85.95,
         "players": [
           {
             "player_id": 4426348,
@@ -908,7 +908,7 @@
             "name": "George Pickens",
             "slot": "FLEX",
             "pro_team_id": 6,
-            "points": 2.5
+            "points": 26.3
           }
         ],
         "gm_id": 3,
