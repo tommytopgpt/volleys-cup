@@ -3,8 +3,8 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-29T01:14:17Z",
-  "espn_matchup_period": 16,
+  "captured_at_utc": "2026-12-29T13:53:23Z",
+  "espn_matchup_period": 17,
   "team_count": 12,
   "player_count": 169,
   "starting_lineup_slots": {
@@ -223,7 +223,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4678008,
@@ -384,7 +384,7 @@
             23,
             25
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4431299,
@@ -1664,11 +1664,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4242335,
-          "name": "Jonathan Taylor",
+          "player_id": 4426385,
+          "name": "Zach Charbonnet",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 11,
+          "pro_team_id": 26,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -1680,7 +1680,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4241389,
@@ -1742,11 +1742,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16024,
-          "name": "Chargers D/ST",
+          "player_id": -16007,
+          "name": "Broncos D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 24,
+          "pro_team_id": 7,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -1758,11 +1758,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 3917232,
-          "name": "Tyler Bass",
+          "player_id": 2971573,
+          "name": "Ka'imi Fairbairn",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 2,
+          "pro_team_id": 34,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -1774,11 +1774,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685247,
-          "name": "Braelon Allen",
+          "player_id": 4242335,
+          "name": "Jonathan Taylor",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 20,
+          "pro_team_id": 11,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -1793,11 +1793,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16007,
-          "name": "Broncos D/ST",
+          "player_id": -16024,
+          "name": "Chargers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 7,
+          "pro_team_id": 24,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1809,11 +1809,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 2971573,
-          "name": "Ka'imi Fairbairn",
+          "player_id": 3917232,
+          "name": "Tyler Bass",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 34,
+          "pro_team_id": 2,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1842,11 +1842,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4426385,
-          "name": "Zach Charbonnet",
+          "player_id": 4685247,
+          "name": "Braelon Allen",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 26,
+          "pro_team_id": 20,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1858,7 +1858,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4431353,
@@ -2127,7 +2127,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4373678,
@@ -2475,7 +2475,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4361370,
@@ -2537,11 +2537,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16034,
-          "name": "Texans D/ST",
+          "player_id": -16025,
+          "name": "49ers D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 34,
+          "pro_team_id": 25,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -2589,11 +2589,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16025,
-          "name": "49ers D/ST",
+          "player_id": -16034,
+          "name": "Texans D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 25,
+          "pro_team_id": 34,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2674,7 +2674,7 @@
             21,
             23
           ],
-          "injury_status": "OUT"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4431452,
