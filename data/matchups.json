@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 16,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-28T23:23:17Z",
+  "captured_at_utc": "2026-12-29T03:07:15Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -16,15 +16,15 @@
       "home": {
         "espn_team_id": 8,
         "points": 0.0,
-        "live_points": 57.0,
-        "projected_final_points": 86.97,
+        "live_points": 75.86,
+        "projected_final_points": 89.46,
         "players": [
           {
             "player_id": 3046779,
             "name": "Jared Goff",
             "slot": "QB",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 10.36
           },
           {
             "player_id": 4887558,
@@ -80,7 +80,7 @@
             "name": "Amon-Ra St. Brown",
             "slot": "FLEX",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 8.5
           }
         ],
         "gm_id": 2,
@@ -240,8 +240,8 @@
       "away": {
         "espn_team_id": 11,
         "points": 0.0,
-        "live_points": 71.22,
-        "projected_final_points": 95.56,
+        "live_points": 90.32,
+        "projected_final_points": 101.37,
         "players": [
           {
             "player_id": 4429084,
@@ -262,7 +262,7 @@
             "name": "Jahmyr Gibbs",
             "slot": "RB",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 19.1
           },
           {
             "player_id": 4361370,
@@ -391,8 +391,8 @@
       "away": {
         "espn_team_id": 3,
         "points": 0.0,
-        "live_points": 71.08,
-        "projected_final_points": 92.93,
+        "live_points": 77.18,
+        "projected_final_points": 87.1,
         "players": [
           {
             "player_id": 3915511,
@@ -427,7 +427,7 @@
             "name": "Malik Nabers",
             "slot": "WR",
             "pro_team_id": 19,
-            "points": 0.0
+            "points": 5.1
           },
           {
             "player_id": 4431459,
@@ -448,7 +448,7 @@
             "name": "Jake Bates",
             "slot": "K",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 1.0
           },
           {
             "player_id": 4870653,
@@ -469,8 +469,8 @@
       "home": {
         "espn_team_id": 12,
         "points": 0.0,
-        "live_points": 75.4,
-        "projected_final_points": 87.66,
+        "live_points": 84.3,
+        "projected_final_points": 89.86,
         "players": [
           {
             "player_id": 4431611,
@@ -533,7 +533,7 @@
             "name": "Jameson Williams",
             "slot": "FLEX",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 8.9
           }
         ],
         "gm_id": 12,
@@ -620,8 +620,8 @@
       "home": {
         "espn_team_id": 7,
         "points": 0.0,
-        "live_points": 93.3,
-        "projected_final_points": 104.46,
+        "live_points": 97.0,
+        "projected_final_points": 102.07,
         "players": [
           {
             "player_id": 4036378,
@@ -663,7 +663,7 @@
             "name": "Isaiah Likely",
             "slot": "TE",
             "pro_team_id": 19,
-            "points": 0.0
+            "points": 3.7
           },
           {
             "player_id": -16024,
@@ -693,8 +693,8 @@
       "away": {
         "espn_team_id": 5,
         "points": 0.0,
-        "live_points": 79.34,
-        "projected_final_points": 86.92,
+        "live_points": 89.34,
+        "projected_final_points": 88.24,
         "players": [
           {
             "player_id": 4837248,
@@ -743,7 +743,7 @@
             "name": "Lions D/ST",
             "slot": "D/ST",
             "pro_team_id": 8,
-            "points": 0.0
+            "points": 10.0
           },
           {
             "player_id": 2473037,
@@ -844,8 +844,8 @@
       "away": {
         "espn_team_id": 6,
         "points": 0.0,
-        "live_points": 80.92,
-        "projected_final_points": 85.95,
+        "live_points": 82.92,
+        "projected_final_points": 84.3,
         "players": [
           {
             "player_id": 4426348,
@@ -894,7 +894,7 @@
             "name": "Giants D/ST",
             "slot": "D/ST",
             "pro_team_id": 19,
-            "points": 0.0
+            "points": 2.0
           },
           {
             "player_id": 4869461,
