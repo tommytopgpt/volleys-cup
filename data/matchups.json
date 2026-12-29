@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 17,
   "source": "ESPN Fantasy API (read-only mMatchupScore/mBoxscore)",
-  "captured_at_utc": "2026-12-29T12:28:21Z",
+  "captured_at_utc": "2026-12-29T14:55:34Z",
   "matchup_count": 6,
   "teams_in_matchups": 12,
   "projections_note": "ESPN live team projections may be null or stale before games. No player kickoff status is inferred.",
@@ -168,7 +168,7 @@
         "espn_team_id": 7,
         "points": 0.0,
         "live_points": 0.0,
-        "projected_final_points": 110.83,
+        "projected_final_points": 118.57,
         "players": [
           {
             "player_id": 4036378,
@@ -185,10 +185,10 @@
             "points": 0.0
           },
           {
-            "player_id": 4242335,
-            "name": "Jonathan Taylor",
+            "player_id": 4426385,
+            "name": "Zach Charbonnet",
             "slot": "RB",
-            "pro_team_id": 11,
+            "pro_team_id": 26,
             "points": 0.0
           },
           {
@@ -213,24 +213,24 @@
             "points": 0.0
           },
           {
-            "player_id": -16024,
-            "name": "Chargers D/ST",
+            "player_id": -16007,
+            "name": "Broncos D/ST",
             "slot": "D/ST",
-            "pro_team_id": 24,
+            "pro_team_id": 7,
             "points": 0.0
           },
           {
-            "player_id": 3917232,
-            "name": "Tyler Bass",
+            "player_id": 2971573,
+            "name": "Ka'imi Fairbairn",
             "slot": "K",
-            "pro_team_id": 2,
+            "pro_team_id": 34,
             "points": 0.0
           },
           {
-            "player_id": 4685247,
-            "name": "Braelon Allen",
+            "player_id": 4242335,
+            "name": "Jonathan Taylor",
             "slot": "FLEX",
-            "pro_team_id": 20,
+            "pro_team_id": 11,
             "points": 0.0
           }
         ],
