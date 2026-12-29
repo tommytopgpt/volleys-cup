@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-29T13:53:23Z",
+  "captured_at_utc": "2026-12-29T22:49:10Z",
   "espn_matchup_period": 17,
   "team_count": 12,
-  "player_count": 169,
+  "player_count": 168,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -187,7 +187,7 @@
             21,
             23
           ],
-          "injury_status": "DOUBTFUL"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4360310,
@@ -761,25 +761,6 @@
             21
           ],
           "injury_status": "NORMAL"
-        },
-        {
-          "player_id": 4596448,
-          "name": "Bucky Irving",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 27,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "OUT"
         },
         {
           "player_id": 4241985,
