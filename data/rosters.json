@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-30T03:42:01Z",
+  "captured_at_utc": "2026-12-30T13:05:34Z",
   "espn_matchup_period": 17,
   "team_count": 12,
-  "player_count": 166,
+  "player_count": 169,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -636,11 +636,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4699354,
-          "name": "Harrison Wallace III",
+          "player_id": 4248528,
+          "name": "Christian Watson",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 22,
+          "pro_team_id": 9,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -651,8 +651,7 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
           "injury_status": "ACTIVE"
         },
@@ -696,11 +695,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16004,
-          "name": "Bengals D/ST",
+          "player_id": -16012,
+          "name": "Chiefs D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 4,
+          "pro_team_id": 12,
           "lineup_slot_id": 16,
           "lineup_slot": "D/ST",
           "role": "starter",
@@ -728,11 +727,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4248528,
-          "name": "Christian Watson",
+          "player_id": 4699354,
+          "name": "Harrison Wallace III",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 9,
+          "pro_team_id": 22,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -743,16 +742,17 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": -16030,
-          "name": "Jaguars D/ST",
+          "player_id": -16004,
+          "name": "Bengals D/ST",
           "position": "D/ST",
           "position_id": 16,
-          "pro_team_id": 30,
+          "pro_team_id": 4,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -762,6 +762,65 @@
             21
           ],
           "injury_status": "NORMAL"
+        },
+        {
+          "player_id": 4569682,
+          "name": "Audric Estime",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 18,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4360516,
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 19,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
+          "player_id": 4869645,
+          "name": "Caleb Douglas",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 15,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23,
+            25
+          ],
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4241478,
@@ -922,11 +981,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4567104,
-          "name": "Will Reichard",
+          "player_id": 4574716,
+          "name": "Harrison Mevis",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 16,
+          "pro_team_id": 0,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -974,6 +1033,25 @@
           "injury_status": "NORMAL"
         },
         {
+          "player_id": 4242214,
+          "name": "Clyde Edwards-Helaire",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 0,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
           "player_id": 4832955,
           "name": "Emmett Johnson",
           "position": "RB",
@@ -1011,25 +1089,6 @@
             23
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 3929630,
-          "name": "Saquon Barkley",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 21,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "INJURY_RESERVE"
         },
         {
           "player_id": 4912274,
@@ -1767,11 +1826,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4685720,
-          "name": "Bryce Young",
+          "player_id": 4426338,
+          "name": "Bo Nix",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 29,
+          "pro_team_id": 7,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1803,11 +1862,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4431353,
-          "name": "Xavier Restrepo",
+          "player_id": 4432708,
+          "name": "Marvin Harrison Jr.",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 10,
+          "pro_team_id": 34,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2460,11 +2519,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4686728,
-          "name": "Gunnar Helm",
+          "player_id": 4360967,
+          "name": "Brevyn Spann-Ford",
           "position": "TE",
           "position_id": 4,
-          "pro_team_id": 10,
+          "pro_team_id": 6,
           "lineup_slot_id": 6,
           "lineup_slot": "TE",
           "role": "starter",
@@ -2698,11 +2757,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4372016,
-          "name": "Jaylen Waddle",
+          "player_id": 4710855,
+          "name": "Konata Mumpfield",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 7,
+          "pro_team_id": 14,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2773,11 +2832,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4571557,
-          "name": "Spencer Shrader",
+          "player_id": 15683,
+          "name": "Justin Tucker",
           "position": "K",
           "position_id": 5,
-          "pro_team_id": 11,
+          "pro_team_id": 12,
           "lineup_slot_id": 17,
           "lineup_slot": "K",
           "role": "starter",
@@ -2883,11 +2942,11 @@
           "injury_status": "INJURY_RESERVE"
         },
         {
-          "player_id": 4710855,
-          "name": "Konata Mumpfield",
+          "player_id": 4372016,
+          "name": "Jaylen Waddle",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 14,
+          "pro_team_id": 7,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
