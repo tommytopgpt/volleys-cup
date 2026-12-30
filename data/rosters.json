@@ -3,10 +3,10 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-29T22:49:10Z",
+  "captured_at_utc": "2026-12-30T03:42:01Z",
   "espn_matchup_period": 17,
   "team_count": 12,
-  "player_count": 168,
+  "player_count": 166,
   "starting_lineup_slots": {
     "Bench": 5,
     "D/ST": 1,
@@ -636,11 +636,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241478,
-          "name": "DeVonta Smith",
+          "player_id": 4699354,
+          "name": "Harrison Wallace III",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 21,
+          "pro_team_id": 22,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -651,7 +651,8 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         },
@@ -763,50 +764,11 @@
           "injury_status": "NORMAL"
         },
         {
-          "player_id": 4241985,
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 30,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4696044,
-          "name": "Kaelon Black",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 25,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23,
-            25
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4699354,
-          "name": "Harrison Wallace III",
+          "player_id": 4241478,
+          "name": "DeVonta Smith",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 22,
+          "pro_team_id": 21,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -817,8 +779,7 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
           "injury_status": "ACTIVE"
         }
