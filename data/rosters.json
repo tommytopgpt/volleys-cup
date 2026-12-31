@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-30T23:48:27Z",
+  "captured_at_utc": "2026-12-31T03:49:57Z",
   "espn_matchup_period": 17,
   "team_count": 12,
   "player_count": 169,
@@ -883,7 +883,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4702555,
@@ -1894,11 +1894,11 @@
       "espn_team_id": 5,
       "players": [
         {
-          "player_id": 4837248,
-          "name": "Fernando Mendoza",
+          "player_id": 2577417,
+          "name": "Dak Prescott",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 13,
+          "pro_team_id": 6,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -1906,8 +1906,7 @@
             0,
             7,
             20,
-            21,
-            25
+            21
           ],
           "injury_status": "ACTIVE"
         },
@@ -1950,11 +1949,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4883647,
-          "name": "Elic Ayomanor",
+          "player_id": 4426502,
+          "name": "Drake London",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 10,
+          "pro_team_id": 1,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1967,14 +1966,14 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
-          "player_id": 3916433,
-          "name": "Jakobi Meyers",
+          "player_id": 4373678,
+          "name": "Khalil Shakir",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 30,
+          "pro_team_id": 2,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -2041,11 +2040,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241474,
-          "name": "Brian Robinson Jr.",
+          "player_id": 4870808,
+          "name": "Jeremiyah Love",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 1,
+          "pro_team_id": 22,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
@@ -2055,16 +2054,17 @@
             7,
             20,
             21,
-            23
+            23,
+            25
           ],
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 2577417,
-          "name": "Dak Prescott",
+          "player_id": 4837248,
+          "name": "Fernando Mendoza",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 6,
+          "pro_team_id": 13,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2072,16 +2072,17 @@
             0,
             7,
             20,
-            21
+            21,
+            25
           ],
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4870808,
-          "name": "Jeremiyah Love",
+          "player_id": 4241474,
+          "name": "Brian Robinson Jr.",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 22,
+          "pro_team_id": 1,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2091,8 +2092,7 @@
             7,
             20,
             21,
-            23,
-            25
+            23
           ],
           "injury_status": "ACTIVE"
         },
@@ -2116,11 +2116,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4426502,
-          "name": "Drake London",
+          "player_id": 4883647,
+          "name": "Elic Ayomanor",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 1,
+          "pro_team_id": 10,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -2133,14 +2133,14 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4373678,
-          "name": "Khalil Shakir",
+          "player_id": 3916433,
+          "name": "Jakobi Meyers",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 2,
+          "pro_team_id": 30,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
