@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-31T13:25:36Z",
+  "captured_at_utc": "2026-12-31T22:48:53Z",
   "espn_matchup_period": 17,
   "team_count": 12,
   "player_count": 169,
@@ -77,7 +77,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4567750,
@@ -363,7 +363,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4871023,
@@ -1117,11 +1117,11 @@
       "espn_team_id": 1,
       "players": [
         {
-          "player_id": 4038941,
-          "name": "Justin Herbert",
+          "player_id": 4432762,
+          "name": "Shedeur Sanders",
           "position": "QB",
           "position_id": 1,
-          "pro_team_id": 24,
+          "pro_team_id": 5,
           "lineup_slot_id": 0,
           "lineup_slot": "QB",
           "role": "starter",
@@ -1150,7 +1150,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4685382,
@@ -2419,7 +2419,7 @@
             23,
             25
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         }
       ]
     },
@@ -2481,7 +2481,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "QUESTIONABLE"
         },
         {
           "player_id": 4361370,
@@ -3217,7 +3217,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 15818,
