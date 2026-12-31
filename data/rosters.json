@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-31T03:49:57Z",
+  "captured_at_utc": "2026-12-31T13:25:36Z",
   "espn_matchup_period": 17,
   "team_count": 12,
   "player_count": 169,
@@ -1847,11 +1847,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4429205,
-          "name": "Jordan Addison",
+          "player_id": 4432708,
+          "name": "Marvin Harrison Jr.",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 16,
+          "pro_team_id": 34,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1867,11 +1867,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4432708,
-          "name": "Marvin Harrison Jr.",
+          "player_id": 4428331,
+          "name": "Rashee Rice",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 34,
+          "pro_team_id": 12,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
