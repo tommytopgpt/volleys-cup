@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2027-01-01T13:54:21Z",
+  "captured_at_utc": "2027-01-01T22:51:21Z",
   "espn_matchup_period": 17,
   "team_count": 12,
   "player_count": 169,
@@ -363,7 +363,7 @@
             21,
             23
           ],
-          "injury_status": "DOUBTFUL"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4871023,
@@ -384,7 +384,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4431299,
@@ -823,7 +823,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4699354,
@@ -1476,7 +1476,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4595348,
@@ -1685,14 +1685,14 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4241389,
-          "name": "CeeDee Lamb",
+          "player_id": 4432708,
+          "name": "Marvin Harrison Jr.",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 6,
+          "pro_team_id": 34,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1705,14 +1705,14 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
-          "player_id": 3126486,
-          "name": "Deebo Samuel Sr.",
+          "player_id": 4428331,
+          "name": "Rashee Rice",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 25,
+          "pro_team_id": 12,
           "lineup_slot_id": 4,
           "lineup_slot": "WR",
           "role": "starter",
@@ -1725,7 +1725,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4361050,
@@ -1851,11 +1851,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4432708,
-          "name": "Marvin Harrison Jr.",
+          "player_id": 4241389,
+          "name": "CeeDee Lamb",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 34,
+          "pro_team_id": 6,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1868,14 +1868,14 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "DOUBTFUL"
         },
         {
-          "player_id": 4428331,
-          "name": "Rashee Rice",
+          "player_id": 3126486,
+          "name": "Deebo Samuel Sr.",
           "position": "WR",
           "position_id": 3,
-          "pro_team_id": 12,
+          "pro_team_id": 25,
           "lineup_slot_id": 20,
           "lineup_slot": "Bench",
           "role": "bench",
@@ -1888,7 +1888,7 @@
             21,
             23
           ],
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         }
       ]
     },
@@ -1970,7 +1970,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4373678,
@@ -2009,7 +2009,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": -16008,
@@ -2423,7 +2423,7 @@
             23,
             25
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         }
       ]
     },
@@ -2684,7 +2684,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4431452,
@@ -2928,7 +2928,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 16800,
