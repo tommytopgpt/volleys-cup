@@ -3,7 +3,7 @@
   "league_id": 822887247,
   "season": 2026,
   "source": "ESPN Fantasy API (read-only mRoster snapshot)",
-  "captured_at_utc": "2026-12-31T22:48:53Z",
+  "captured_at_utc": "2027-01-01T03:57:58Z",
   "espn_matchup_period": 17,
   "team_count": 12,
   "player_count": 169,
@@ -363,7 +363,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "DOUBTFUL"
         },
         {
           "player_id": 4871023,
@@ -727,18 +727,17 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4699354,
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "position_id": 3,
-          "pro_team_id": 22,
+          "player_id": 4696044,
+          "name": "Kaelon Black",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 25,
           "lineup_slot_id": 23,
           "lineup_slot": "FLEX",
           "role": "starter",
           "eligible_slot_ids": [
+            2,
             3,
-            4,
-            5,
             7,
             20,
             21,
@@ -746,22 +745,6 @@
             25
           ],
           "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": -16004,
-          "name": "Bengals D/ST",
-          "position": "D/ST",
-          "position_id": 16,
-          "pro_team_id": 4,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            16,
-            20,
-            21
-          ],
-          "injury_status": "NORMAL"
         },
         {
           "player_id": 4569682,
@@ -841,6 +824,27 @@
             23
           ],
           "injury_status": "QUESTIONABLE"
+        },
+        {
+          "player_id": 4699354,
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "position_id": 3,
+          "pro_team_id": 22,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            3,
+            4,
+            5,
+            7,
+            20,
+            21,
+            23,
+            25
+          ],
+          "injury_status": "ACTIVE"
         }
       ]
     },
@@ -867,11 +871,11 @@
           "injury_status": "ACTIVE"
         },
         {
-          "player_id": 4887558,
-          "name": "Emanuel Wilson",
+          "player_id": 4575131,
+          "name": "Jacory Croskey-Merritt",
           "position": "RB",
           "position_id": 2,
-          "pro_team_id": 26,
+          "pro_team_id": 28,
           "lineup_slot_id": 2,
           "lineup_slot": "RB",
           "role": "starter",
@@ -883,7 +887,7 @@
             21,
             23
           ],
-          "injury_status": "QUESTIONABLE"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4702555,
@@ -1052,6 +1056,25 @@
           "injury_status": "ACTIVE"
         },
         {
+          "player_id": 4887558,
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "position_id": 2,
+          "pro_team_id": 26,
+          "lineup_slot_id": 20,
+          "lineup_slot": "Bench",
+          "role": "bench",
+          "eligible_slot_ids": [
+            2,
+            3,
+            7,
+            20,
+            21,
+            23
+          ],
+          "injury_status": "ACTIVE"
+        },
+        {
           "player_id": 4832955,
           "name": "Emmett Johnson",
           "position": "RB",
@@ -1068,25 +1091,6 @@
             21,
             23,
             25
-          ],
-          "injury_status": "ACTIVE"
-        },
-        {
-          "player_id": 4575131,
-          "name": "Jacory Croskey-Merritt",
-          "position": "RB",
-          "position_id": 2,
-          "pro_team_id": 28,
-          "lineup_slot_id": 20,
-          "lineup_slot": "Bench",
-          "role": "bench",
-          "eligible_slot_ids": [
-            2,
-            3,
-            7,
-            20,
-            21,
-            23
           ],
           "injury_status": "ACTIVE"
         },
